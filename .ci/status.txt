@@ -1,0 +1,42 @@
+commit: 5add345dd9b0acb47c72363ed0cd58a1fbb0a9dd
+when: 2026-12-05 07:59 UTC
+quarto: 1.10.19
+html: success
+post folders in docs: 15
+  docs/posts/2024-07-26-welcome/
+  docs/posts/2024-08-03-bigdata-privacy-poverty/
+  docs/posts/2024-08-05-Olympic-history/
+  docs/posts/2024-10-05-extract-table-from-pdf/
+  docs/posts/2024-10-09-ai-good-or-evil/
+  docs/posts/2025-02-01-public-data-panel/
+  docs/posts/2025-12-26-public-data-in-iran/
+  docs/posts/2026-02-23-phd-students/
+  docs/posts/2026-02-28-decent-work/
+  docs/posts/2026-05-12-food-basket-and-wage/
+  docs/posts/2026-05-26-poverty-and-war/
+  docs/posts/2026-06-03-geography-and-class/
+  docs/posts/2026-06-21-inflation-and-welfare/
+  docs/posts/2026-07-12-heat-and-football/
+  docs/posts/2026-09-22-private-schools-64-fold/
+feed items: 15
+--- last lines of the render log
+[1m[34m[ 1/17] about.qmd[39m[22m
+[1m[34m[ 2/17] posts/2024-07-26-welcome/index.qmd[39m[22m
+[1m[34m[ 3/17] posts/2026-06-21-inflation-and-welfare/index.qmd[39m[22m
+[1m[34m[ 4/17] posts/2024-08-05-Olympic-history/index.qmd[39m[22m
+[1m[34m[ 5/17] posts/2026-05-12-food-basket-and-wage/index.qmd[39m[22m
+[1m[34m[ 6/17] posts/2024-10-05-extract-table-from-pdf/index.qmd[39m[22m
+[1m[34m[ 7/17] posts/2026-07-12-heat-and-football/index.qmd[39m[22m
+[1m[34m[ 8/17] posts/2026-02-23-phd-students/index.qmd[39m[22m
+[1m[34m[ 9/17] posts/2026-09-22-private-schools-64-fold/index.qmd[39m[22m
+[1m[34m[10/17] posts/2025-12-26-public-data-in-iran/index.qmd[39m[22m
+[1m[34m[11/17] posts/2025-02-01-public-data-panel/index.qmd[39m[22m
+[1m[34m[12/17] posts/2024-08-03-bigdata-privacy-poverty/index.qmd[39m[22m
+[1m[34m[13/17] posts/2026-02-28-decent-work/index.qmd[39m[22m
+[1m[34m[14/17] posts/2024-10-09-ai-good-or-evil/index.qmd[39m[22m
+[1m[34m[15/17] posts/2026-06-03-geography-and-class/index.qmd[39m[22m
+[1m[34m[16/17] posts/2026-05-26-poverty-and-war/index.qmd[39m[22m
+[1m[34m[17/17] index.qmd[39m[22m
+
+Output created: docs/index.html
+

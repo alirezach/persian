@@ -1,0 +1,80 @@
+name: Render blog (review branch)
+
+# Renders the blog on GitHub and commits docs/ to the review branch it ran on,
+# with a short report in .ci/status.txt. It runs on pushes to summaries-2026
+# and when started by hand from the Actions tab. It never runs on pushes to
+# gh-pages, so rendering locally and pushing docs/ keeps working as before.
+on:
+  workflow_dispatch:
+  push:
+    branches: [summaries-2026]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Quarto
+        id: setup
+        continue-on-error: true
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.10.19
+
+      - name: Set up Quarto, second try
+        if: steps.setup.outcome == 'failure'
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.10.19
+
+      # Posts with R code are frozen (_freeze/), so no R is needed here.
+      - name: Render
+        id: html
+        continue-on-error: true
+        run: quarto render 2>&1 | tee /tmp/html.log
+
+      - name: Keep the committed pages if the render failed
+        if: steps.html.outcome != 'success'
+        run: |
+          rm -rf docs
+          git checkout HEAD -- docs || true
+
+      - name: Report and commit
+        if: ${{ !cancelled() }}
+        env:
+          HTML_OUTCOME: ${{ steps.html.outcome }}
+        run: |
+          mkdir -p .ci
+          {
+            echo "commit: ${GITHUB_SHA}"
+            echo "when: $(date -u '+%Y-%m-%d %H:%M UTC')"
+            echo "quarto: $(quarto --version 2>/dev/null || echo missing)"
+            echo "html: ${HTML_OUTCOME:-skipped}"
+            echo "post folders in docs: $(ls -d docs/posts/*/ 2>/dev/null | wc -l)"
+            ls -d docs/posts/*/ 2>/dev/null | sed 's/^/  /' || true
+            echo "feed items: $(grep -o '<item>' docs/index.xml 2>/dev/null | wc -l)"
+            echo "--- last lines of the render log"
+            tail -n 40 /tmp/html.log 2>/dev/null || true
+          } > .ci/status.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs .ci
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit --quiet -m "CI render for ${GITHUB_SHA::7}"
+            git push origin "HEAD:${GITHUB_REF_NAME}" || { git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; }
+          fi
