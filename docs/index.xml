@@ -9,13 +9,14 @@
 <link>https://alirezach.github.io/persian/</link>
 <atom:link href="https://alirezach.github.io/persian/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.6.1</generator>
-<lastBuildDate>Tue, 08 Oct 2024 20:30:00 GMT</lastBuildDate>
+<generator>quarto-1.10.19</generator>
+<lastBuildDate>Wed, 09 Oct 2024 00:00:00 GMT</lastBuildDate>
 <item>
   <title>هوش مصنوعی؛ خیر یا شر؟</title>
   <dc:creator>علیرضا چمن‌زار</dc:creator>
   <link>https://alirezach.github.io/persian/posts/2024-10-09-ai-good-or-evil/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -35,12 +36,12 @@
 
 
 <div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">ارجاع</h2><div><div class="quarto-appendix-secondary-label">برای استناد به این یادداشت می‌توانید از فرمت زیر استفاده کنید:</div><div id="ref-چمن‌زار2024" class="csl-entry quarto-appendix-citeas">
-چمن‌زار, علیرضا. 2024. <span>“هوش مصنوعی؛ خیر یا شر؟.”</span> October 9,
-2024. <a href="https://bit.ly/AIgoodorevil">https://bit.ly/AIgoodorevil</a>.
+چمن‌زار, علیرضا. 2024. <span>“هوش مصنوعی؛ خیر یا شر؟.”</span> October 9.
+<a href="https://bit.ly/AIgoodorevil">https://bit.ly/AIgoodorevil</a>.
 </div></div></section></div> ]]></description>
   <category>پژوهشخوانی</category>
   <guid>https://alirezach.github.io/persian/posts/2024-10-09-ai-good-or-evil/</guid>
-  <pubDate>Tue, 08 Oct 2024 20:30:00 GMT</pubDate>
+  <pubDate>Wed, 09 Oct 2024 00:00:00 GMT</pubDate>
   <media:content url="https://alirezach.github.io/persian/posts/2024-10-09-ai-good-or-evil/Ai good or evil.jpeg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -48,6 +49,7 @@
   <dc:creator>علیرضا چمن‌زار</dc:creator>
   <link>https://alirezach.github.io/persian/posts/2024-10-05-extract-table-from-pdf/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -68,11 +70,11 @@
 
 <div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">ارجاع</h2><div><div class="quarto-appendix-secondary-label">برای استناد به این یادداشت می‌توانید از فرمت زیر استفاده کنید:</div><div id="ref-چمن‌زار2024" class="csl-entry quarto-appendix-citeas">
 چمن‌زار, علیرضا. 2024. <span>“استخراج داده‌های جداول از PDF بدون
-برنامه‌نویسی .”</span> October 5, 2024. <a href="https://bit.ly/extract-table-from-pdf">https://bit.ly/extract-table-from-pdf</a>.
+برنامه‌نویسی .”</span> October 5. <a href="https://bit.ly/extract-table-from-pdf">https://bit.ly/extract-table-from-pdf</a>.
 </div></div></section></div> ]]></description>
   <category>تحلیل داده</category>
   <guid>https://alirezach.github.io/persian/posts/2024-10-05-extract-table-from-pdf/</guid>
-  <pubDate>Fri, 04 Oct 2024 20:30:00 GMT</pubDate>
+  <pubDate>Sat, 05 Oct 2024 00:00:00 GMT</pubDate>
   <media:content url="https://alirezach.github.io/persian/posts/2024-10-05-extract-table-from-pdf/featured.png" medium="image" type="image/png" height="82" width="144"/>
 </item>
 <item>
@@ -80,6 +82,7 @@
   <dc:creator>علیرضا چمن‌زار</dc:creator>
   <link>https://alirezach.github.io/persian/posts/2024-08-05-Olympic-history/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -123,7 +126,7 @@
 <section id="کتابخانههای-مورد-نیاز" class="level3">
 <h3 class="anchored" data-anchor-id="کتابخانههای-مورد-نیاز">کتابخانه‌های مورد نیاز</h3>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><span class="fu" style="color: #4758AB;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">library</span>(dplyr)</span>
 <span id="cb1-2"><span class="fu" style="color: #4758AB;
@@ -152,7 +155,7 @@ background-color: null;
 font-style: inherit;">library</span>(stringr)</span>
 <span id="cb1-10"><span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">library</span>(hrbrthemes)</span></code></pre></div>
+font-style: inherit;">library</span>(hrbrthemes)</span></code></pre></div></div>
 </div>
 </section>
 <section id="دادهها" class="level3">
@@ -167,7 +170,7 @@ font-style: inherit;">library</span>(hrbrthemes)</span></code></pre></div>
 <section id="فراخوانی-دادهها" class="level3">
 <h3 class="anchored" data-anchor-id="فراخوانی-دادهها">فراخوانی داده‌ها</h3>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1">data_history <span class="ot" style="color: #003B4F;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1">data_history <span class="ot" style="color: #003B4F;
 background-color: null;
 font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
 background-color: null;
@@ -208,13 +211,13 @@ font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">read.csv</span>(<span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"NOC/noc2country.csv"</span>)</span></code></pre></div>
+font-style: inherit;">"NOC/noc2country.csv"</span>)</span></code></pre></div></div>
 </div>
 </section>
 <section id="بررسی-اولیه-دادهها" class="level3">
 <h3 class="anchored" data-anchor-id="بررسی-اولیه-دادهها">بررسی اولیه داده‌ها</h3>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><span class="do" style="color: #5E5E5E;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><span class="do" style="color: #5E5E5E;
 background-color: null;
 font-style: italic;">## 1896-2016</span></span>
 <span id="cb3-2"><span class="fu" style="color: #4758AB;
@@ -243,19 +246,19 @@ background-color: null;
 font-style: italic;">## 2024-medalist</span></span>
 <span id="cb3-10"><span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">tibble</span>(data_2024_medalist)</span></code></pre></div>
+font-style: inherit;">tibble</span>(data_2024_medalist)</span></code></pre></div></div>
 </div>
 </section>
 </section>
 <section id="پاکسازی-و-تجمیع-دادهها" class="level2">
 <h2 class="anchored" data-anchor-id="پاکسازی-و-تجمیع-دادهها">پاکسازی و تجمیع داده‌ها</h2>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb4" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><span class="co" style="color: #5E5E5E;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><span class="co" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">#Preapring Dataset 1896-2016</span></span>
 <span id="cb4-2"><span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">glimpse</span>(data_history)</span></code></pre></div>
+font-style: inherit;">glimpse</span>(data_history)</span></code></pre></div></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Rows: 271,116
 Columns: 15
@@ -275,7 +278,7 @@ $ Sport  &lt;chr&gt; "Basketball", "Judo", "Football", "Tug-Of-War", "Speed Skat
 $ Event  &lt;chr&gt; "Basketball Men's Basketball", "Judo Men's Extra-Lightweight", …
 $ Medal  &lt;chr&gt; NA, NA, NA, "Gold", NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA,…</code></pre>
 </div>
-<div class="sourceCode cell-code" id="cb6" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1">data_history_clean <span class="ot" style="color: #003B4F;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1">data_history_clean <span class="ot" style="color: #003B4F;
 background-color: null;
 font-style: inherit;">&lt;-</span> data_history <span class="sc" style="color: #5E5E5E;
 background-color: null;
@@ -835,13 +838,13 @@ font-style: inherit;">""</span>),</span>
 background-color: null;
 font-style: inherit;">season =</span> <span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">tolower</span>(season))</span></code></pre></div>
+font-style: inherit;">tolower</span>(season))</span></code></pre></div></div>
 </div>
 </section>
 <section id="ذخیره-فایل-نهایی" class="level2">
 <h2 class="anchored" data-anchor-id="ذخیره-فایل-نهایی">ذخیره فایل نهایی</h2>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb7" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><span class="fu" style="color: #4758AB;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">write.csv</span>(olympic_1896_2024_clean, <span class="at" style="color: #657422;
 background-color: null;
@@ -851,17 +854,17 @@ font-style: inherit;">"olympic_1896_2024.csv"</span>, <span class="at" style="co
 background-color: null;
 font-style: inherit;">row.names =</span> <span class="cn" style="color: #8f5902;
 background-color: null;
-font-style: inherit;">FALSE</span>)</span></code></pre></div>
+font-style: inherit;">FALSE</span>)</span></code></pre></div></div>
 </div>
 </section>
 <section id="خروجی-نهایی" class="level2">
 <h2 class="anchored" data-anchor-id="خروجی-نهایی">خروجی نهایی</h2>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb8" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><span class="fu" style="color: #4758AB;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">tibble</span>(<span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">head</span>(olympic_1896_2024_clean))</span></code></pre></div>
+font-style: inherit;">head</span>(olympic_1896_2024_clean))</span></code></pre></div></div>
 </div>
 </section>
 <section id="از-دریچه-نمودارها" class="level2">
@@ -870,7 +873,7 @@ font-style: inherit;">head</span>(olympic_1896_2024_clean))</span></code></pre><
 <section id="تعداد-کلی-شرکتکنندهها" class="level2">
 <h2 class="anchored" data-anchor-id="تعداد-کلی-شرکتکنندهها">تعداد کلی شرکت‌کننده‌ها</h2>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb9" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1">participant_counts <span class="ot" style="color: #003B4F;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1">participant_counts <span class="ot" style="color: #003B4F;
 background-color: null;
 font-style: inherit;">&lt;-</span> olympic_1896_2024_clean <span class="sc" style="color: #5E5E5E;
 background-color: null;
@@ -1162,12 +1165,12 @@ font-style: inherit;">theme</span>(<span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">legend.position =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"top"</span>)</span></code></pre></div>
+font-style: inherit;">"top"</span>)</span></code></pre></div></div>
 </div>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb10" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><span class="fu" style="color: #4758AB;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">ggplotly</span>(plot_participants)</span></code></pre></div>
+font-style: inherit;">ggplotly</span>(plot_participants)</span></code></pre></div></div>
 <div class="cell-output-display">
 <div class="plotly html-widget html-fill-item" id="htmlwidget-424da99326380706a010" style="width:100%;height:278px;"></div>
 <script type="application/json" data-for="htmlwidget-424da99326380706a010">{"x":{"data":[{"x":[1896,1900,1904,1906,1908,1912,1920,1924,1928,1932,1936,1948,1952,1956,1960,1964,1968,1972,1976,1980,1984,1988,1992,1996,2000,2004,2008,2012,2016,2020,2024],"y":[176,1219,650,841,2024,2409,2675,3256,3246,1922,4482,4402,4931,3346,5348,5134,5552,7105,6070,5252,6789,8442,9379,10321,10637,10530,10866,10499,11171,11625,11095],"text":["year: 1896<br />Count:   176<br />season: summer","year: 1900<br />Count:  1219<br />season: summer","year: 1904<br />Count:   650<br />season: summer","year: 1906<br />Count:   841<br />season: summer","year: 1908<br />Count:  2024<br />season: summer","year: 1912<br />Count:  2409<br />season: summer","year: 1920<br />Count:  2675<br />season: summer","year: 1924<br />Count:  3256<br />season: summer","year: 1928<br />Count:  3246<br />season: summer","year: 1932<br />Count:  1922<br />season: summer","year: 1936<br />Count:  4482<br />season: summer","year: 1948<br />Count:  4402<br />season: summer","year: 1952<br />Count:  4931<br />season: summer","year: 1956<br />Count:  3346<br />season: summer","year: 1960<br />Count:  5348<br />season: summer","year: 1964<br />Count:  5134<br />season: summer","year: 1968<br />Count:  5552<br />season: summer","year: 1972<br />Count:  7105<br />season: summer","year: 1976<br />Count:  6070<br />season: summer","year: 1980<br />Count:  5252<br />season: summer","year: 1984<br />Count:  6789<br />season: summer","year: 1988<br />Count:  8442<br />season: summer","year: 1992<br />Count:  9379<br />season: summer","year: 1996<br />Count: 10321<br />season: summer","year: 2000<br />Count: 10637<br />season: summer","year: 2004<br />Count: 10530<br />season: summer","year: 2008<br />Count: 10866<br />season: summer","year: 2012<br />Count: 10499<br />season: summer","year: 2016<br />Count: 11171<br />season: summer","year: 2020<br />Count: 11625<br />season: summer","year: 2024<br />Count: 11095<br />season: summer"],"type":"scatter","mode":"markers+lines","marker":{"autocolorscale":false,"color":"rgba(255,165,0,1)","opacity":0.5,"size":11.338582677165356,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(255,165,0,1)"}},"hoveron":"points","name":"summer","legendgroup":"summer","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","line":{"width":7.559055118110237,"color":"rgba(255,165,0,1)","dash":"solid"},"frame":null},{"x":[1924,1928,1932,1936,1948,1952,1956,1960,1964,1968,1972,1976,1980,1984,1988,1992,1994,1998,2002,2006,2010,2014,2022],"y":[313,460,252,668,668,694,821,665,1094,1160,1008,1127,1071,1272,1425,1801,1738,2176,2397,2494,2535,2743,2874],"text":["year: 1924<br />Count:   313<br />season: winter","year: 1928<br />Count:   460<br />season: winter","year: 1932<br />Count:   252<br />season: winter","year: 1936<br />Count:   668<br />season: winter","year: 1948<br />Count:   668<br />season: winter","year: 1952<br />Count:   694<br />season: winter","year: 1956<br />Count:   821<br />season: winter","year: 1960<br />Count:   665<br />season: winter","year: 1964<br />Count:  1094<br />season: winter","year: 1968<br />Count:  1160<br />season: winter","year: 1972<br />Count:  1008<br />season: winter","year: 1976<br />Count:  1127<br />season: winter","year: 1980<br />Count:  1071<br />season: winter","year: 1984<br />Count:  1272<br />season: winter","year: 1988<br />Count:  1425<br />season: winter","year: 1992<br />Count:  1801<br />season: winter","year: 1994<br />Count:  1738<br />season: winter","year: 1998<br />Count:  2176<br />season: winter","year: 2002<br />Count:  2397<br />season: winter","year: 2006<br />Count:  2494<br />season: winter","year: 2010<br />Count:  2535<br />season: winter","year: 2014<br />Count:  2743<br />season: winter","year: 2022<br />Count:  2874<br />season: winter"],"type":"scatter","mode":"markers+lines","marker":{"autocolorscale":false,"color":"rgba(0,0,255,1)","opacity":0.5,"size":11.338582677165356,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(0,0,255,1)"}},"hoveron":"points","name":"winter","legendgroup":"winter","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","line":{"width":7.559055118110237,"color":"rgba(0,0,255,1)","dash":"solid"},"frame":null},{"x":[1914,1914],"y":[-396.45000000000005,12197.450000000001],"text":"xintercept: 1914","type":"scatter","mode":"lines","line":{"width":1.8897637795275593,"color":"rgba(255,0,0,0.3)","dash":"dash"},"hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null},{"x":[1918,1918],"y":[-396.45000000000005,12197.450000000001],"text":"xintercept: 1918","type":"scatter","mode":"lines","line":{"width":1.8897637795275593,"color":"rgba(255,0,0,0.3)","dash":"dash"},"hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null},{"x":[1939,1939],"y":[-396.45000000000005,12197.450000000001],"text":"xintercept: 1939","type":"scatter","mode":"lines","line":{"width":1.8897637795275593,"color":"rgba(0,0,255,0.3)","dash":"dash"},"hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null},{"x":[1945,1945],"y":[-396.45000000000005,12197.450000000001],"text":"xintercept: 1945","type":"scatter","mode":"lines","line":{"width":1.8897637795275593,"color":"rgba(0,0,255,0.3)","dash":"dash"},"hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null},{"x":[1916],"y":[8000],"text":"WWI","hovertext":"x: 1916<br />y: 8000","textfont":{"size":14.66456692913386,"color":"rgba(255,0,0,1)"},"type":"scatter","mode":"text","hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null},{"x":[1942],"y":[9000],"text":"WWII","hovertext":"x: 1942<br />y: 9000","textfont":{"size":14.66456692913386,"color":"rgba(0,0,255,1)"},"type":"scatter","mode":"text","hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null}],"layout":{"margin":{"t":50.581430745814302,"r":7.3059360730593621,"b":47.001522070015227,"l":54.794520547945211},"font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724},"title":{"text":"Participation in Olympics","font":{"color":"rgba(0,0,0,1)","family":"","size":17.534246575342465},"x":0,"xref":"paper"},"xaxis":{"domain":[0,1],"automargin":true,"type":"linear","autorange":false,"range":[1889.5999999999999,2030.4000000000001],"tickmode":"array","ticktext":["1920","1960","2000"],"tickvals":[1920,1960,2000],"categoryorder":"array","categoryarray":["1920","1960","2000"],"nticks":null,"ticks":"","tickcolor":null,"ticklen":3.6529680365296811,"tickwidth":0,"showticklabels":true,"tickfont":{"color":"rgba(77,77,77,1)","family":"","size":11.68949771689498},"tickangle":-0,"showline":false,"linecolor":null,"linewidth":0,"showgrid":true,"gridcolor":"rgba(235,235,235,1)","gridwidth":0.66417600664176002,"zeroline":false,"anchor":"y","title":{"text":"year","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724}},"hoverformat":".2f"},"yaxis":{"domain":[0,1],"automargin":true,"type":"linear","autorange":false,"range":[-396.45000000000005,12197.450000000001],"tickmode":"array","ticktext":["0","3000","6000","9000","12000"],"tickvals":[5.6843418860808015e-14,3000,6000,9000,12000],"categoryorder":"array","categoryarray":["0","3000","6000","9000","12000"],"nticks":null,"ticks":"","tickcolor":null,"ticklen":3.6529680365296811,"tickwidth":0,"showticklabels":true,"tickfont":{"color":"rgba(77,77,77,1)","family":"","size":11.68949771689498},"tickangle":-0,"showline":false,"linecolor":null,"linewidth":0,"showgrid":true,"gridcolor":"rgba(235,235,235,1)","gridwidth":0.66417600664176002,"zeroline":false,"anchor":"x","title":{"text":"Athlets","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724}},"hoverformat":".2f"},"shapes":[{"type":"rect","fillcolor":null,"line":{"color":null,"width":0,"linetype":[]},"yref":"paper","xref":"paper","x0":0,"x1":1,"y0":0,"y1":1}],"showlegend":true,"legend":{"bgcolor":null,"bordercolor":null,"borderwidth":0,"font":{"color":"rgba(0,0,0,1)","family":"","size":11.68949771689498},"title":{"text":"season","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724}}},"hovermode":"closest","barmode":"relative"},"config":{"doubleClick":"reset","modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"source":"A","attrs":{"297c7ba0338c":{"x":{},"y":{},"colour":{},"type":"scatter"},"297c74f21031":{"x":{},"y":{},"colour":{}},"297cf4d11dc":{"xintercept":{}},"297c733819f9":{"xintercept":{}},"297c73653386":{"xintercept":{}},"297c2da570ae":{"xintercept":{}},"297c30953e52":{"x":{},"y":{}},"297c337524ec":{"x":{},"y":{}}},"cur_data":"297c7ba0338c","visdat":{"297c7ba0338c":["function (y) ","x"],"297c74f21031":["function (y) ","x"],"297cf4d11dc":["function (y) ","x"],"297c733819f9":["function (y) ","x"],"297c73653386":["function (y) ","x"],"297c2da570ae":["function (y) ","x"],"297c30953e52":["function (y) ","x"],"297c337524ec":["function (y) ","x"]},"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
@@ -1178,7 +1181,7 @@ font-style: inherit;">ggplotly</span>(plot_participants)</span></code></pre></di
 <section id="توزیع-سنی-تاریخ-المپیک-1896-2024" class="level4">
 <h4 class="anchored" data-anchor-id="توزیع-سنی-تاریخ-المپیک-1896-2024">توزیع سنی تاریخ المپیک (1896-2024)</h4>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb11" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1">age_distribution <span class="ot" style="color: #003B4F;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1">age_distribution <span class="ot" style="color: #003B4F;
 background-color: null;
 font-style: inherit;">&lt;-</span> olympic_1896_2024_clean <span class="sc" style="color: #5E5E5E;
 background-color: null;
@@ -1240,7 +1243,7 @@ background-color: null;
 font-style: inherit;">+</span></span>
 <span id="cb11-9">  <span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">theme_ipsum_rc</span>()</span></code></pre></div>
+font-style: inherit;">theme_ipsum_rc</span>()</span></code></pre></div></div>
 </div>
 <div class="cell">
 <div class="cell-output-display">
@@ -1252,7 +1255,7 @@ font-style: inherit;">theme_ipsum_rc</span>()</span></code></pre></div>
 <section id="توزیع-سنی-به-تفکیک-سال-انیمیشن" class="level4">
 <h4 class="anchored" data-anchor-id="توزیع-سنی-به-تفکیک-سال-انیمیشن">توزیع سنی به تفکیک سال (انیمیشن)</h4>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb12" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><span class="fu" style="color: #4758AB;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">library</span>(gganimate)</span>
 <span id="cb12-2">p <span class="ot" style="color: #003B4F;
@@ -1342,7 +1345,7 @@ font-style: inherit;">1000</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">height =</span> <span class="dv" style="color: #AD0000;
 background-color: null;
-font-style: inherit;">1000</span>)))</span></code></pre></div>
+font-style: inherit;">1000</span>)))</span></code></pre></div></div>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1357,7 +1360,7 @@ font-style: inherit;">1000</span>)))</span></code></pre></div>
 <section id="نسبت-جنسیتی" class="level4">
 <h4 class="anchored" data-anchor-id="نسبت-جنسیتی">نسبت جنسیتی</h4>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb13" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><span class="co" style="color: #5E5E5E;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><span class="co" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;"># محاسبه نسبت جنسیتی به تفکیک سال</span></span>
 <span id="cb13-2">gender_ratio <span class="ot" style="color: #003B4F;
@@ -1472,7 +1475,7 @@ background-color: null;
 font-style: inherit;">+</span></span>
 <span id="cb13-16">  <span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">theme_minimal</span>()</span></code></pre></div>
+font-style: inherit;">theme_minimal</span>()</span></code></pre></div></div>
 </div>
 <div class="cell">
 <div class="cell-output-display">
@@ -1484,7 +1487,7 @@ font-style: inherit;">theme_minimal</span>()</span></code></pre></div>
 <section id="نسبت-مشارکت-مردان-و-زنان-در-المپیک" class="level4">
 <h4 class="anchored" data-anchor-id="نسبت-مشارکت-مردان-و-زنان-در-المپیک">نسبت مشارکت مردان و زنان در المپیک</h4>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb14" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1">gender_distribution <span class="ot" style="color: #003B4F;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1">gender_distribution <span class="ot" style="color: #003B4F;
 background-color: null;
 font-style: inherit;">&lt;-</span> olympic_1896_2024_clean <span class="sc" style="color: #5E5E5E;
 background-color: null;
@@ -1727,7 +1730,7 @@ font-style: inherit;">element_blank</span>(),</span>
 background-color: null;
 font-style: inherit;">legend.position =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"none"</span>)</span></code></pre></div>
+font-style: inherit;">"none"</span>)</span></code></pre></div></div>
 </div>
 <div class="cell">
 <div class="cell-output-display">
@@ -1739,7 +1742,7 @@ font-style: inherit;">"none"</span>)</span></code></pre></div>
 <section id="نسبت-مشارکت-مردان-و-زنان-در-المپیک-جارت-دوم" class="level4">
 <h4 class="anchored" data-anchor-id="نسبت-مشارکت-مردان-و-زنان-در-المپیک-جارت-دوم">نسبت مشارکت مردان و زنان در المپیک (جارت دوم)</h4>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb15" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1">gender_inequality_in_years <span class="ot" style="color: #003B4F;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1">gender_inequality_in_years <span class="ot" style="color: #003B4F;
 background-color: null;
 font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
 background-color: null;
@@ -1894,7 +1897,7 @@ background-color: null;
 font-style: inherit;">+</span></span>
 <span id="cb15-12">  <span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">theme_ipsum</span>()</span></code></pre></div>
+font-style: inherit;">theme_ipsum</span>()</span></code></pre></div></div>
 </div>
 <div class="cell">
 <div class="cell-output-display">
@@ -1909,7 +1912,7 @@ font-style: inherit;">theme_ipsum</span>()</span></code></pre></div>
 <section id="کشورها-با-بیشتر-مدال-کسب-شده-در-تاریخ-المپیک" class="level4">
 <h4 class="anchored" data-anchor-id="کشورها-با-بیشتر-مدال-کسب-شده-در-تاریخ-المپیک">کشورها با بیشتر مدال کسب شده در تاریخ المپیک</h4>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb16" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><span class="fu" style="color: #4758AB;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">library</span>(waffle)</span>
 <span id="cb16-2">medal_counts <span class="ot" style="color: #003B4F;
@@ -2363,7 +2366,7 @@ font-style: inherit;">40</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">20</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
-font-style: inherit;">40</span>))</span></code></pre></div>
+font-style: inherit;">40</span>))</span></code></pre></div></div>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -2378,13 +2381,12 @@ font-style: inherit;">40</span>))</span></code></pre></div>
 </section>
 
 <div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">ارجاع</h2><div><div class="quarto-appendix-secondary-label">برای استناد به این یادداشت می‌توانید از فرمت زیر استفاده کنید:</div><div id="ref-چمن‌زار2024" class="csl-entry quarto-appendix-citeas">
-چمن‌زار, علیرضا. 2024. <span>“المپیک زیر ذره‌بین.”</span> September 3,
-2024. <a href="https://bit.ly/Olympic-history">https://bit.ly/Olympic-history</a>.
+چمن‌زار, علیرضا. 2024. <span>“المپیک زیر ذره‌بین.”</span> September 3. <a href="https://bit.ly/Olympic-history">https://bit.ly/Olympic-history</a>.
 </div></div></section></div> ]]></description>
   <category>تحلیل داده</category>
   <category>داده</category>
   <guid>https://alirezach.github.io/persian/posts/2024-08-05-Olympic-history/</guid>
-  <pubDate>Mon, 02 Sep 2024 20:30:00 GMT</pubDate>
+  <pubDate>Tue, 03 Sep 2024 00:00:00 GMT</pubDate>
   <media:content url="https://alirezach.github.io/persian/posts/2024-08-05-Olympic-history/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -2392,6 +2394,7 @@ font-style: inherit;">40</span>))</span></code></pre></div>
   <dc:creator>علیرضا چمن‌زار</dc:creator>
   <link>https://alirezach.github.io/persian/posts/2024-08-03-bigdata-privacy-poverty/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -2450,17 +2453,18 @@ font-style: inherit;">40</span>))</span></code></pre></div>
 </ol>
 </section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">ارجاع</h2><div><div class="quarto-appendix-secondary-label">برای استناد به این یادداشت می‌توانید از فرمت زیر استفاده کنید:</div><div id="ref-چمن‌زار2024" class="csl-entry quarto-appendix-citeas">
 چمن‌زار, علیرضا. 2024. <span>“فقر، کلان داده و حریم خصوصی.”</span> August
-3, 2024. <a href="https://bit.ly/bigdata-privacy-poverty">https://bit.ly/bigdata-privacy-poverty</a>.
+3. <a href="https://bit.ly/bigdata-privacy-poverty">https://bit.ly/bigdata-privacy-poverty</a>.
 </div></div></section></div> ]]></description>
   <category>پژوهشخوانی</category>
   <guid>https://alirezach.github.io/persian/posts/2024-08-03-bigdata-privacy-poverty/</guid>
-  <pubDate>Fri, 02 Aug 2024 20:30:00 GMT</pubDate>
+  <pubDate>Sat, 03 Aug 2024 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>به وبلاگ من خوش‌آمدید</title>
   <dc:creator>علیرضا چمن‌زار</dc:creator>
   <link>https://alirezach.github.io/persian/posts/2024-07-26-welcome/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -2475,7 +2479,7 @@ font-style: inherit;">40</span>))</span></code></pre></div>
  ]]></description>
   <category>عمومی</category>
   <guid>https://alirezach.github.io/persian/posts/2024-07-26-welcome/</guid>
-  <pubDate>Thu, 25 Jul 2024 20:30:00 GMT</pubDate>
+  <pubDate>Fri, 26 Jul 2024 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
