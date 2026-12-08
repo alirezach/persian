@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fa" xml:lang="fa" dir="rtl"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.10.19">
@@ -38,20 +38,21 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
+<link href="../../images/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c431a61cb85a8b1190e765303034a1dd.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-1bde689a0bc5c1e7cae5983fd474ca90.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c431a61cb85a8b1190e765303034a1dd.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-a3146cb2ac0c5bf23295d0f10d35c8b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-2d611e17e1c7f38f13f19dbf1f5b964e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-a3146cb2ac0c5bf23295d0f10d35c8b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-8a5d916fe02867eedbeb70f7cbb81320.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-7f9a07de3f2ee6317ef358646ab99df1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-8a5d916fe02867eedbeb70f7cbb81320.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -81,7 +82,6 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
-<link rel="stylesheet" href="../../fa.css">
 <meta property="og:title" content="ثبات فریبنده در بازار کار جهان – تحلیل داده با علی‌رضا">
 <meta property="og:description" content="نرخ بیکاری جهان ثابت مانده، اما ۲۸۴ میلیون کارگر در فقر مطلق‌اند و ۲٫۱ میلیارد نفر کار غیررسمی دارند. خلاصهٔ یادداشتی دربارهٔ فرسایش کار شایسته.">
 <meta property="og:site_name" content="تحلیل داده با علی‌رضا">
@@ -234,7 +234,8 @@ ul.task-list li input[type="checkbox"] {
       }
     };
     const authorPrefersDark = false;
-    const darkModeDefault = authorPrefersDark;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
       document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
       document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
     let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
@@ -247,6 +248,14 @@ ul.task-list li input[type="checkbox"] {
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
     };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
     // Switch to dark mode if need be
     if (hasAlternateSentinel()) {
       toggleColorMode(true);
@@ -256,7 +265,7 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+  <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
@@ -269,108 +278,80 @@ ul.task-list li input[type="checkbox"] {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="https://alirezach.github.io"> 
-<span class="menu-text">صفحه اصلی</span></a>
-  </li>  
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="../../index.html"> 
-<span class="menu-text">وبلاگ</span></a>
+<span class="menu-text">یادداشت‌ها</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://alirezach.github.io"> 
+<span class="menu-text">سایت انگلیسی</span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="../../index.xml"> <i class="bi bi-rss" role="img">
+    <a class="nav-link" href="../../index.xml"> <i class="bi bi-rss" role="img" aria-label="خوراک RSS">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/alirezachamanzar/"> <i class="bi bi-linkedin" role="img">
+    <a class="nav-link" href="https://github.com/alirezach"> <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://x.com/alirezach"> <i class="bi bi-twitter" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-bi-github" role="link" data-bs-toggle="dropdown" aria-expanded="false">
-      <i class="bi bi-github" role="img">
-</i> 
- <span class="menu-text"></span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-bi-github">    
-        <li>
-    <a class="dropdown-item" href="https://github.com/alirezach/persian">
- <span class="dropdown-text">سورس کد</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="https://github.com/alirezach/persian/issues">
- <span class="dropdown-text">مشکلات را گزارش دهید</span></a>
-  </li>  
-    </ul>
-  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
   <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="تغییر حالت تاریک"><i class="bi"></i></a>
-  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="تغییر حالت خواندن">
-  <div class="quarto-reader-toggle-btn">
-  <i class="bi"></i>
-  </div>
-</a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
 <!-- content -->
-<header id="title-block-header" class="quarto-title-block default page-columns page-full">
-  <div class="quarto-title-banner page-columns page-full">
-    <div class="quarto-title column-body">
-      <h1 class="title">ثبات فریبنده در بازار کار جهان</h1>
-                  <div>
-        <div class="description">
-          نرخ بیکاری جهان ثابت مانده، اما ۲۸۴ میلیون کارگر در فقر مطلق‌اند و ۲٫۱ میلیارد نفر کار غیررسمی دارند. خلاصهٔ یادداشتی دربارهٔ فرسایش کار شایسته.
-        </div>
-      </div>
-                          <div class="quarto-categories">
-                <div class="quarto-category">بازار کار</div>
-                <div class="quarto-category">قلمرو رفاه</div>
-              </div>
-                  </div>
-  </div>
-    
-  
-  <div class="quarto-title-meta">
-
-      <div>
-      <div class="quarto-title-meta-heading">نویسنده</div>
-      <div class="quarto-title-meta-contents">
-               <p>علیرضا چمن‌زار </p>
-            </div>
-    </div>
-      
-      <div>
-      <div class="quarto-title-meta-heading">منتشر شده در</div>
-      <div class="quarto-title-meta-contents">
-        <p class="date">2/28/26</p>
-      </div>
-    </div>
-    
-      
-    </div>
-    
-  
-  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content quarto-banner-title-block" id="quarto-document-content">
+<main class="content" id="quarto-document-content">
 
 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">ثبات فریبنده در بازار کار جهان</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">بازار کار</div>
+    <div class="quarto-category">قلمرو رفاه</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    نرخ بیکاری جهان ثابت مانده، اما ۲۸۴ میلیون کارگر در فقر مطلق‌اند و ۲٫۱ میلیارد نفر کار غیررسمی دارند. خلاصهٔ یادداشتی دربارهٔ فرسایش کار شایسته.
+  </div>
+</div>
 
 
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">نویسنده</div>
+    <div class="quarto-title-meta-contents">
+             <p>علیرضا چمن‌زار </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">منتشر شده در</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">۹ اسفند ۱۴۰۴</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
 
 
 <p>سازمان بین‌المللی کار در گزارش «اشتغال و روندهای اجتماعی ۲۰۲۶» پیش‌بینی می‌کند نرخ بیکاری جهان در ۴٫۹ درصد (۱۸۶ میلیون نفر) بماند. یادداشت این ثبات را فریبنده می‌داند، چون شاخص‌های کار شایسته پشت آن فرسوده شده است: ۲۸۴ میلیون کارگر با درآمد کمتر از ۳ دلار در روز در فقر مطلق‌اند، ۲٫۱ میلیارد نفر کار غیررسمی دارند و سهم نیروی کار از درآمد ملی در ۲۰۲۵ به ۵۲٫۶ درصد رسیده که هنوز از ۵۳ درصدِ سال ۲۰۱۹ پایین‌تر است. سرعت جابه‌جایی نیروی کار به بخش‌های پربهره‌ور در فاصلهٔ ۲۰۱۵ تا ۲۰۲۵ نصفِ دههٔ پیش از آن بوده و نرخ جهانی اشتغال غیررسمی، بعد از یک دورهٔ طولانی کاهش، ۰٫۳ واحد درصد بالا رفته است.</p>
@@ -480,6 +461,11 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -797,13 +783,13 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>ساخته شده با R و کوارتو بر بستر گیتهاب</p>
+<p>© ۱۴۰۳–۱۴۰۵ علیرضا چمن‌زار</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
-<p>©<a href="https://github.com/alirezach">علیرضا چمن‌زار</a> 1403~</p>
+<p>ساخته شده با R و <a href="https://quarto.org">کوارتو</a> بر بستر گیتهاب · <a href="https://github.com/alirezach/persian">سورس کد</a> · <a href="https://github.com/alirezach/persian/issues">گزارش مشکل</a></p>
 </div>
   </div>
 </footer>

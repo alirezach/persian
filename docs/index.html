@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fa" xml:lang="fa" dir="rtl"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="یادداشت‌های تحلیلی و آموزشی علیرضا چمن‌زار در دنیای تحلیل داده.">
 
 <title>یادداشت‌های تحلیلی و آموزشی در دنیای تحلیل داده – تحلیل داده با علی‌رضا</title>
 <style>
@@ -36,22 +37,22 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./images/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-listing/list.min.js"></script>
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c431a61cb85a8b1190e765303034a1dd.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-1bde689a0bc5c1e7cae5983fd474ca90.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c431a61cb85a8b1190e765303034a1dd.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a3146cb2ac0c5bf23295d0f10d35c8b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-2d611e17e1c7f38f13f19dbf1f5b964e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-a3146cb2ac0c5bf23295d0f10d35c8b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-84b4737fc21d9270146d86c77ac646b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-08c9f46926ddc2532b50c9d5bbe176b3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-84b4737fc21d9270146d86c77ac646b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -82,20 +83,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-notes-listing .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-image','listing-date','listing-title','listing-reading-time','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-date','listing-title','listing-reading-time','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-project","listing-lang","listing-dir","listing-website","listing-filters","listing-format","listing-language","listing-editor","listing-engines","listing-freeze","listing-title-block-banner","listing-author","listing-toc","listing-toc-depth","listing-title","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-date-format","listing-image","listing-citation","listing-appendix-cite-as","listing-execute","listing-engine"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-notes-listing'] = new List('listing-notes-listing', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -139,21 +140,16 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="fa.css">
 <link rel="alternate" type="application/rss+xml" title="تحلیل داده با علی‌رضا" href="index.xml" data-external="1"><meta property="og:title" content="یادداشت‌های تحلیلی و آموزشی در دنیای تحلیل داده – تحلیل داده با علی‌رضا">
-<meta property="og:image" content="https://alirezach.github.io/persian/posts/2024-10-05-extract-table-from-pdf/featured.png">
+<meta property="og:description" content="یادداشت‌های تحلیلی و آموزشی علیرضا چمن‌زار در دنیای تحلیل داده.">
 <meta property="og:site_name" content="تحلیل داده با علی‌رضا">
-<meta property="og:image:height" content="1024">
-<meta property="og:image:width" content="1792">
 <meta name="twitter:title" content="یادداشت‌های تحلیلی و آموزشی در دنیای تحلیل داده – تحلیل داده با علی‌رضا">
-<meta name="twitter:image" content="https://alirezach.github.io/persian/posts/2024-10-05-extract-table-from-pdf/featured.png">
+<meta name="twitter:description" content="یادداشت‌های تحلیلی و آموزشی علیرضا چمن‌زار در دنیای تحلیل داده.">
 <meta name="twitter:site" content="@alirezach">
-<meta name="twitter:image-height" content="1024">
-<meta name="twitter:image-width" content="1792">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -296,7 +292,8 @@ window.Quarto = {
       }
     };
     const authorPrefersDark = false;
-    const darkModeDefault = authorPrefersDark;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
       document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
       document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
     let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
@@ -309,6 +306,14 @@ window.Quarto = {
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
     };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
     // Switch to dark mode if need be
     if (hasAlternateSentinel()) {
       toggleColorMode(true);
@@ -318,7 +323,7 @@ window.Quarto = {
   </script>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+  <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
@@ -331,544 +336,258 @@ window.Quarto = {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="https://alirezach.github.io"> 
-<span class="menu-text">صفحه اصلی</span></a>
-  </li>  
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link active" href="./index.html" aria-current="page"> 
-<span class="menu-text">وبلاگ</span></a>
+<span class="menu-text">یادداشت‌ها</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://alirezach.github.io"> 
+<span class="menu-text">سایت انگلیسی</span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="./index.xml"> <i class="bi bi-rss" role="img">
+    <a class="nav-link" href="./index.xml"> <i class="bi bi-rss" role="img" aria-label="خوراک RSS">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/alirezachamanzar/"> <i class="bi bi-linkedin" role="img">
+    <a class="nav-link" href="https://github.com/alirezach"> <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://x.com/alirezach"> <i class="bi bi-twitter" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-bi-github" role="link" data-bs-toggle="dropdown" aria-expanded="false">
-      <i class="bi bi-github" role="img">
-</i> 
- <span class="menu-text"></span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-bi-github">    
-        <li>
-    <a class="dropdown-item" href="https://github.com/alirezach/persian">
- <span class="dropdown-text">سورس کد</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="https://github.com/alirezach/persian/issues">
- <span class="dropdown-text">مشکلات را گزارش دهید</span></a>
-  </li>  
-    </ul>
-  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
   <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="تغییر حالت تاریک"><i class="bi"></i></a>
-  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="تغییر حالت خواندن">
-  <div class="quarto-reader-toggle-btn">
-  <i class="bi"></i>
-  </div>
-</a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
 <!-- content -->
-<header id="title-block-header" class="quarto-title-block default page-columns page-full">
-  <div class="quarto-title-banner page-columns page-full">
-    <div class="quarto-title column-page-left">
-      <h1 class="title">یادداشت‌های تحلیلی و آموزشی در دنیای تحلیل داده</h1>
-                      </div>
-  </div>
-    
-  
-  <div class="quarto-title-meta column-page-left">
-
-      
-    
-      
-    </div>
-    
-  
-  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
-    <h5 class="quarto-listing-category-title">دسته‌بندی‌ها</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">همه <span class="quarto-category-count">(15)</span></div><div class="category" data-category="JUQ4JUEyJUQ5JTg1JUQ5JTg4JUQ4JUIyJUQ4JUI0">آموزش <span class="quarto-category-count">(2)</span></div><div class="category" data-category="JUQ4JUE4JUQ4JUE3JUQ4JUIyJUQ4JUE3JUQ4JUIxJTIwJURBJUE5JUQ4JUE3JUQ4JUIx">بازار کار <span class="quarto-category-count">(2)</span></div><div class="category" data-category="JUQ5JUJFJURBJTk4JUQ5JTg4JUQ5JTg3JUQ4JUI0JUQ4JUFFJUQ5JTg4JUQ4JUE3JUQ5JTg2JURCJThD">پژوهشخوانی <span class="quarto-category-count">(2)</span></div><div class="category" data-category="JUQ4JUFBJUQ4JUFEJUQ5JTg0JURCJThDJUQ5JTg0JTIwJUQ4JUFGJUQ4JUE3JUQ4JUFGJUQ5JTg3">تحلیل داده <span class="quarto-category-count">(2)</span></div><div class="category" data-category="JUQ4JUFGJUQ4JUE3JUQ4JUFGJUQ5JTg3">داده <span class="quarto-category-count">(3)</span></div><div class="category" data-category="JUQ4JUFGJUQ5JTgyJURCJThDJUQ5JTgyJUQ5JTg3">دقیقه <span class="quarto-category-count">(3)</span></div><div class="category" data-category="JUQ4JUI5JUQ5JTg1JUQ5JTg4JUQ5JTg1JURCJThD">عمومی <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3">قلمرو رفاه <span class="quarto-category-count">(8)</span></div><div class="category" data-category="JUQ5JTg1JUQ4JUFEJURCJThDJUQ4JUI3JTIwJUQ4JUIyJURCJThDJUQ4JUIzJUQ4JUFB">محیط زیست <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUQ5JTg1JUQ4JUI5JURCJThDJUQ4JUI0JUQ4JUFB">معیشت <span class="quarto-category-count">(2)</span></div><div class="category" data-category="JUQ5JTg2JUQ4JUE3JUQ4JUE4JUQ4JUIxJUQ4JUE3JUQ4JUE4JUQ4JUIxJURCJThD">نابرابری <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
-<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
 
 
+<header id="title-block-header">
+<h1 class="title display-7">یادداشت‌های تحلیلی و آموزشی در دنیای تحلیل داده</h1>
 
+</header>
 
 
-
-
-
-
-
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="JUQ4JUEyJUQ5JTg1JUQ5JTg4JUQ4JUIyJUQ4JUI0JTJDJUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3JTJDJUQ4JUFGJUQ5JTgyJURCJThDJUQ5JTgyJUQ5JTg3" data-listing-date-sort="1790035200000" data-listing-file-modified-sort="1796457526921" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="219">
-<div class="thumbnail"><a href="./posts/2026-09-22-private-schools-64-fold/index.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2026-09-22-private-schools-64-fold/index.html" class="no-external">تعداد مدارس غیردولتی در سه دههٔ گذشته ۶۴ برابر شد</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ4JUEyJUQ5JTg1JUQ5JTg4JUQ4JUIyJUQ4JUI0'); return false;">آموزش</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3'); return false;">قلمرو رفاه</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ4JUFGJUQ5JTgyJURCJThDJUQ5JTgyJUQ5JTg3'); return false;">دقیقه</div>
-
-</div>
-<div class="delink listing-description"><a href="./posts/2026-09-22-private-schools-64-fold/index.html" class="no-external">
-<p>سقف شهریهٔ مصوب متوسطهٔ دوم در تهران از دستمزد پایهٔ یک سال کارگر حداقل‌بگیر بیشتر است. خلاصهٔ یادداشتی دربارهٔ کالایی‌سازی آموزش عمومی.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./posts/2026-09-22-private-schools-64-fold/index.html" class="no-external">
-<div class="listing-date">
-Sep 22, 2026
-</div>
-<div class="listing-reading-time">2 دقیقه</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="JUQ5JTg1JUQ4JUFEJURCJThDJUQ4JUI3JTIwJUQ4JUIyJURCJThDJUQ4JUIzJUQ4JUFBJTJDJUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3" data-listing-date-sort="1783814400000" data-listing-file-modified-sort="1796457526921" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="186">
-<div class="thumbnail"><a href="./posts/2026-07-12-heat-and-football/index.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2026-07-12-heat-and-football/index.html" class="no-external">توقف دقیقهٔ ۲۲: وقتی گرما وارد تقویم رسمی فوتبال شد</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ5JTg1JUQ4JUFEJURCJThDJUQ4JUI3JTIwJUQ4JUIyJURCJThDJUQ4JUIzJUQ4JUFB'); return false;">محیط زیست</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3'); return false;">قلمرو رفاه</div>
-
-</div>
-<div class="delink listing-description"><a href="./posts/2026-07-12-heat-and-football/index.html" class="no-external">
-<p>فیفا برای گرما توقف اجباری گذاشته، اما پیش‌بینی می‌شود جام جهانی ۲۰۲۶ دست‌کم ۹ میلیون تن گاز گلخانه‌ای منتشر کند. خلاصهٔ یادداشتی دربارهٔ فوتبال و بحران اقلیمی.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./posts/2026-07-12-heat-and-football/index.html" class="no-external">
-<div class="listing-date">
-Jul 12, 2026
-</div>
-<div class="listing-reading-time">1 دقیقه</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="JUQ5JTg1JUQ4JUI5JURCJThDJUQ4JUI0JUQ4JUFBJTJDJUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3" data-listing-date-sort="1782000000000" data-listing-file-modified-sort="1796457526921" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="175">
-<div class="thumbnail"><a href="./posts/2026-06-21-inflation-and-welfare/index.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2026-06-21-inflation-and-welfare/index.html" class="no-external">تورم و بازتوزیع نابرابر رفاه</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ5JTg1JUQ4JUI5JURCJThDJUQ4JUI0JUQ4JUFB'); return false;">معیشت</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3'); return false;">قلمرو رفاه</div>
-
-</div>
-<div class="delink listing-description"><a href="./posts/2026-06-21-inflation-and-welfare/index.html" class="no-external">
-<p>از فروردین ۱۳۹۵ تا اردیبهشت ۱۴۰۵ قیمت خوراکی‌ها بیش از ۴٬۰۰۰ درصد بالا رفته و فاصلهٔ تورم دهک‌ها باز شده است. خلاصهٔ یک یادداشت.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./posts/2026-06-21-inflation-and-welfare/index.html" class="no-external">
-<div class="listing-date">
-Jun 21, 2026
-</div>
-<div class="listing-reading-time">1 دقیقه</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-categories="JUQ5JTg2JUQ4JUE3JUQ4JUE4JUQ4JUIxJUQ4JUE3JUQ4JUE4JUQ4JUIxJURCJThDJTJDJUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3" data-listing-date-sort="1780444800000" data-listing-file-modified-sort="1796457526921" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="274">
-<div class="thumbnail"><a href="./posts/2026-06-03-geography-and-class/index.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2026-06-03-geography-and-class/index.html" class="no-external">سایهٔ سنگین جغرافیا و طبقه بر آیندهٔ انسان</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ5JTg2JUQ4JUE3JUQ4JUE4JUQ4JUIxJUQ4JUE3JUQ4JUE4JUQ4JUIxJURCJThD'); return false;">نابرابری</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3'); return false;">قلمرو رفاه</div>
-
-</div>
-<div class="delink listing-description"><a href="./posts/2026-06-03-geography-and-class/index.html" class="no-external">
-<p>بانک جهانی می‌گوید نابرابری در خانه، محله و محل کار ساخته می‌شود، اما از ریشه‌های سیاسی آن کم می‌گوید. خلاصهٔ یادداشتی دربارهٔ شاخص تازهٔ سرمایهٔ انسانی.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./posts/2026-06-03-geography-and-class/index.html" class="no-external">
-<div class="listing-date">
-Jun 3, 2026
-</div>
-<div class="listing-reading-time">2 دقیقه</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="4" data-categories="JUQ4JUE4JUQ4JUE3JUQ4JUIyJUQ4JUE3JUQ4JUIxJTIwJURBJUE5JUQ4JUE3JUQ4JUIxJTJDJUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3" data-listing-date-sort="1779753600000" data-listing-file-modified-sort="1796457526921" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="231">
-<div class="thumbnail"><a href="./posts/2026-05-26-poverty-and-war/index.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2026-05-26-poverty-and-war/index.html" class="no-external">جغرافیای فقر در شعاع جنگ</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ4JUE4JUQ4JUE3JUQ4JUIyJUQ4JUE3JUQ4JUIxJTIwJURBJUE5JUQ4JUE3JUQ4JUIx'); return false;">بازار کار</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3'); return false;">قلمرو رفاه</div>
-
-</div>
-<div class="delink listing-description"><a href="./posts/2026-05-26-poverty-and-war/index.html" class="no-external">
-<p>در سناریوی شوک نفتیِ سازمان بین‌المللی کار، ساعات کار در سال ۲۰۲۷ معادل ۳۸ میلیون شغل تمام‌وقت کاهش می‌یابد. خلاصهٔ یادداشتی دربارهٔ پیامدهای جنگ ۴۰روزه برای طبقات فرودست.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./posts/2026-05-26-poverty-and-war/index.html" class="no-external">
-<div class="listing-date">
-May 26, 2026
-</div>
-<div class="listing-reading-time">2 دقیقه</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="5" data-categories="JUQ5JTg1JUQ4JUI5JURCJThDJUQ4JUI0JUQ4JUFBJTJDJUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3" data-listing-date-sort="1778544000000" data-listing-file-modified-sort="1796457526921" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="222">
-<div class="thumbnail"><a href="./posts/2026-05-12-food-basket-and-wage/index.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2026-05-12-food-basket-and-wage/index.html" class="no-external">سفره‌ای که یارانه و کالابرگ هم نجاتش نداد</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ5JTg1JUQ4JUI5JURCJThDJUQ4JUI0JUQ4JUFB'); return false;">معیشت</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3'); return false;">قلمرو رفاه</div>
-
-</div>
-<div class="delink listing-description"><a href="./posts/2026-05-12-food-basket-and-wage/index.html" class="no-external">
-<p>هزینهٔ سبد غذایی مطلوب یک خانوار ۳٫۱ نفری در فروردین ۱۴۰۵ حدود ۲۳ میلیون تومان است، بیشتر از حداقل دستمزد. خلاصهٔ یک یادداشت.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./posts/2026-05-12-food-basket-and-wage/index.html" class="no-external">
-<div class="listing-date">
-May 12, 2026
-</div>
-<div class="listing-reading-time">2 دقیقه</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="6" data-categories="JUQ4JUE4JUQ4JUE3JUQ4JUIyJUQ4JUE3JUQ4JUIxJTIwJURBJUE5JUQ4JUE3JUQ4JUIxJTJDJUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3" data-listing-date-sort="1772236800000" data-listing-file-modified-sort="1796457526921" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="247">
-<div class="thumbnail"><a href="./posts/2026-02-28-decent-work/index.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2026-02-28-decent-work/index.html" class="no-external">ثبات فریبنده در بازار کار جهان</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ4JUE4JUQ4JUE3JUQ4JUIyJUQ4JUE3JUQ4JUIxJTIwJURBJUE5JUQ4JUE3JUQ4JUIx'); return false;">بازار کار</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3'); return false;">قلمرو رفاه</div>
-
-</div>
-<div class="delink listing-description"><a href="./posts/2026-02-28-decent-work/index.html" class="no-external">
-<p>نرخ بیکاری جهان ثابت مانده، اما ۲۸۴ میلیون کارگر در فقر مطلق‌اند و ۲٫۱ میلیارد نفر کار غیررسمی دارند. خلاصهٔ یادداشتی دربارهٔ فرسایش کار شایسته.</p>
-</a></div>
+<div class="hero wrap">
+<div class="scene" data-scene="" data-hill="100,97,93,88,83,78,73,67,60,53,47,43,42,43,44,44,43,41,38,34,29,24,20,19,20,22,23,22,19,15,10,6,4" aria-hidden="true">
+<div class="scene-frame">
+<svg class="scene-still" viewbox="0 0 33 100" preserveaspectratio="none" focusable="false"><path d="M0,100V22H1V24H2V27H3V30H4V33H5V37H6V40H7V44H8V48H9V53H10V57H11V60H12V60H13V60H14V59H15V59H16V60H17V61H18V63H19V66H20V69H21V72H22V75H23V75H24V75H25V73H26V73H27V73H28V75H29V78H30V81H31V84H32V85H33V100Z"></path></svg>
+<canvas class="scene-art"></canvas>
 </div>
-<div class="metadata">
-<a href="./posts/2026-02-28-decent-work/index.html" class="no-external">
-<div class="listing-date">
-Feb 28, 2026
 </div>
-<div class="listing-reading-time">2 دقیقه</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="7" data-categories="JUQ4JUEyJUQ5JTg1JUQ5JTg4JUQ4JUIyJUQ4JUI0JTJDJUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3" data-listing-date-sort="1771804800000" data-listing-file-modified-sort="1796457526921" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="237">
-<div class="thumbnail"><a href="./posts/2026-02-23-phd-students/index.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2026-02-23-phd-students/index.html" class="no-external">سراب توسعهٔ علمی</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ4JUEyJUQ5JTg1JUQ5JTg4JUQ4JUIyJUQ4JUI0'); return false;">آموزش</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ5JTgyJUQ5JTg0JUQ5JTg1JUQ4JUIxJUQ5JTg4JTIwJUQ4JUIxJUQ5JTgxJUQ4JUE3JUQ5JTg3'); return false;">قلمرو رفاه</div>
-
-</div>
-<div class="delink listing-description"><a href="./posts/2026-02-23-phd-students/index.html" class="no-external">
-<p>ایران حدود ۱۵۰ هزار دانشجوی دکتری دارد: ۴۳٫۳ درصد در علوم انسانی، ۱۰٫۶ درصد در علوم پایه و بیش از یک‌سوم در تهران. خلاصهٔ یک یادداشت.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./posts/2026-02-23-phd-students/index.html" class="no-external">
-<div class="listing-date">
-Feb 23, 2026
-</div>
-<div class="listing-reading-time">2 دقیقه</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="8" data-categories="JUQ4JUFGJUQ4JUE3JUQ4JUFGJUQ5JTg3JTJDJUQ4JUFGJUQ5JTgyJURCJThDJUQ5JTgyJUQ5JTg3" data-listing-date-sort="1766707200000" data-listing-file-modified-sort="1796457526920" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="221">
-<div class="thumbnail"><a href="./posts/2025-12-26-public-data-in-iran/index.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2025-12-26-public-data-in-iran/index.html" class="no-external">ضرورت انتشار داده‌های عمومی در ایران</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ4JUFGJUQ4JUE3JUQ4JUFGJUQ5JTg3'); return false;">داده</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ4JUFGJUQ5JTgyJURCJThDJUQ5JTgyJUQ5JTg3'); return false;">دقیقه</div>
-
-</div>
-<div class="delink listing-description"><a href="./posts/2025-12-26-public-data-in-iran/index.html" class="no-external">
-<p>قانون دسترسی آزاد به اطلاعات نزدیک به ۱۷ سال است تصویب شده، اما فاصلهٔ قانون و اجرا هنوز پر نشده است. خلاصهٔ یادداشتی دربارهٔ دادهٔ باز در ایران.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./posts/2025-12-26-public-data-in-iran/index.html" class="no-external">
-<div class="listing-date">
-Dec 26, 2025
-</div>
-<div class="listing-reading-time">2 دقیقه</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="9" data-categories="JUQ4JUFGJUQ4JUE3JUQ4JUFGJUQ5JTg3JTJDJUQ4JUFGJUQ5JTgyJURCJThDJUQ5JTgyJUQ5JTg3" data-listing-date-sort="1738368000000" data-listing-file-modified-sort="1796457526920" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="213">
-<div class="thumbnail"><a href="./posts/2025-02-01-public-data-panel/index.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2025-02-01-public-data-panel/index.html" class="no-external">گزارش نشست «داده عمومی، کالای عمومی، خیر عمومی»</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ4JUFGJUQ4JUE3JUQ4JUFGJUQ5JTg3'); return false;">داده</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ4JUFGJUQ5JTgyJURCJThDJUQ5JTgyJUQ5JTg3'); return false;">دقیقه</div>
-
-</div>
-<div class="delink listing-description"><a href="./posts/2025-02-01-public-data-panel/index.html" class="no-external">
-<p>شش سخنران از بازار سرمایه، دانشگاه، شورای شهر و کسب‌وکار دربارهٔ موانع انتشار دادهٔ عمومی در ایران حرف زدند. خلاصهٔ گزارش نشست.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./posts/2025-02-01-public-data-panel/index.html" class="no-external">
-<div class="listing-date">
-Feb 1, 2025
-</div>
-<div class="listing-reading-time">2 دقیقه</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="10" data-categories="JUQ5JUJFJURBJTk4JUQ5JTg4JUQ5JTg3JUQ4JUI0JUQ4JUFFJUQ5JTg4JUQ4JUE3JUQ5JTg2JURCJThD" data-listing-date-sort="1728432000000" data-listing-file-modified-sort="1796457526920" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="253">
-<div class="thumbnail"><a href="./posts/2024-10-09-ai-good-or-evil/index.html" class="no-external">
-
-<img loading="lazy" src="./posts/2024-10-09-ai-good-or-evil/Ai good or evil.jpeg" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2024-10-09-ai-good-or-evil/index.html" class="no-external">هوش مصنوعی؛ خیر یا شر؟</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ5JUJFJURBJTk4JUQ5JTg4JUQ5JTg3JUQ4JUI0JUQ4JUFFJUQ5JTg4JUQ4JUE3JUQ5JTg2JURCJThD'); return false;">پژوهشخوانی</div>
-
-</div>
-<div class="delink listing-description"><a href="./posts/2024-10-09-ai-good-or-evil/index.html" class="no-external">
-<p>بررسی پتانسیل‌ها و خطرات هوش مصنوعی و مسیری که باید برای مواجهه با آن طی کنیم</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./posts/2024-10-09-ai-good-or-evil/index.html" class="no-external">
-<div class="listing-date">
-Oct 9, 2024
-</div>
-<div class="listing-reading-time">2 دقیقه</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="11" data-categories="JUQ4JUFBJUQ4JUFEJUQ5JTg0JURCJThDJUQ5JTg0JTIwJUQ4JUFGJUQ4JUE3JUQ4JUFGJUQ5JTg3" data-listing-date-sort="1728086400000" data-listing-file-modified-sort="1796457526917" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="269">
-<div class="thumbnail"><a href="./posts/2024-10-05-extract-table-from-pdf/index.html" class="no-external">
-
-<img loading="lazy" src="./posts/2024-10-05-extract-table-from-pdf/featured.png" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2024-10-05-extract-table-from-pdf/index.html" class="no-external">استخراج داده‌های جداول از PDF بدون برنامه‌نویسی</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ4JUFBJUQ4JUFEJUQ5JTg0JURCJThDJUQ5JTg0JTIwJUQ4JUFGJUQ4JUE3JUQ4JUFGJUQ5JTg3'); return false;">تحلیل داده</div>
-
-</div>
-<div class="delink listing-description"><a href="./posts/2024-10-05-extract-table-from-pdf/index.html" class="no-external">
-<p>استخراج یک یا چند جدول به صورت هم‌زمان از فایل‌های پی‌دی‌اف</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./posts/2024-10-05-extract-table-from-pdf/index.html" class="no-external">
-<div class="listing-date">
-Oct 5, 2024
-</div>
-<div class="listing-reading-time">2 دقیقه</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="12" data-categories="JUQ4JUFBJUQ4JUFEJUQ5JTg0JURCJThDJUQ5JTg0JTIwJUQ4JUFGJUQ4JUE3JUQ4JUFGJUQ5JTg3JTJDJUQ4JUFGJUQ4JUE3JUQ4JUFGJUQ5JTg3" data-listing-date-sort="1725321600000" data-listing-file-modified-sort="1796457526853" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2625">
-<div class="thumbnail"><a href="./posts/2024-08-05-Olympic-history/index.html" class="no-external">
-
-<img loading="lazy" src="./posts/2024-08-05-Olympic-history/featured.jpg" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2024-08-05-Olympic-history/index.html" class="no-external">المپیک زیر ذره‌بین</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ4JUFBJUQ4JUFEJUQ5JTg0JURCJThDJUQ5JTg0JTIwJUQ4JUFGJUQ4JUE3JUQ4JUFGJUQ5JTg3'); return false;">تحلیل داده</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ4JUFGJUQ4JUE3JUQ4JUFGJUQ5JTg3'); return false;">داده</div>
-
-</div>
-<div class="delink listing-description"><a href="./posts/2024-08-05-Olympic-history/index.html" class="no-external">
-<p>بررسی تاریخی داده‌های المپیک با تاکید بر برابری جنسیتی</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./posts/2024-08-05-Olympic-history/index.html" class="no-external">
-<div class="listing-date">
-Sep 3, 2024
-</div>
-<div class="listing-reading-time">14 دقیقه</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="13" data-categories="JUQ5JUJFJURBJTk4JUQ5JTg4JUQ5JTg3JUQ4JUI0JUQ4JUFFJUQ5JTg4JUQ4JUE3JUQ5JTg2JURCJThD" data-listing-date-sort="1722643200000" data-listing-file-modified-sort="1796457526680" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1299">
-<div class="thumbnail"><a href="./posts/2024-08-03-bigdata-privacy-poverty/index.html" class="no-external">
-
-<p class="card-img-top"><img loading='lazy' src="posts/2024-08-03-bigdata-privacy-poverty/bigdatavsprivacy.jpeg" alt="تصویر ساخته‌ی هوش مصنوعی است." title="تصویر ساخته‌ی هوش مصنوعی است." class="thumbnail-image card-img"/></p>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2024-08-03-bigdata-privacy-poverty/index.html" class="no-external">فقر، کلان داده و حریم خصوصی</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ5JUJFJURBJTk4JUQ5JTg4JUQ5JTg3JUQ4JUI0JUQ4JUFFJUQ5JTg4JUQ4JUE3JUQ5JTg2JURCJThD'); return false;">پژوهشخوانی</div>
-
-</div>
-<div class="delink listing-description"><a href="./posts/2024-08-03-bigdata-privacy-poverty/index.html" class="no-external">
-<p>پیشرفت تکنولوژی‌هایی مثل هوش مصنوعی که زاده دنیای کلان داده‌ها هستند، آیا بشریت را به رفاه می‌رساند؟</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./posts/2024-08-03-bigdata-privacy-poverty/index.html" class="no-external">
-<div class="listing-date">
-Aug 3, 2024
-</div>
-<div class="listing-reading-time">7 دقیقه</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="14" data-categories="JUQ4JUI5JUQ5JTg1JUQ5JTg4JUQ5JTg1JURCJThD" data-listing-date-sort="1721952000000" data-listing-file-modified-sort="1796457526679" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="27">
-<div class="thumbnail"><a href="./posts/2024-07-26-welcome/index.html" class="no-external">
-
-<p class="card-img-top"><img loading='lazy' src="posts/2024-07-26-welcome/thumbnail.jpg"  class="thumbnail-image card-img"/></p>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2024-07-26-welcome/index.html" class="no-external">به وبلاگ من خوش‌آمدید</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('JUQ4JUI5JUQ5JTg1JUQ5JTg4JUQ5JTg1JURCJThD'); return false;">عمومی</div>
-
+<div class="hero-avatar">
+<p><img src="images/portrait.jpg" alt="پرترهٔ علیرضا چمن‌زار" width="704" height="880"></p>
 </div>
-<div class="delink listing-description"><a href="./posts/2024-07-26-welcome/index.html" class="no-external">
-این اولین تلاش من برای راه‌اندازی وبلاگ به کمک R و کوارتو هست.
-</a></div>
+<section id="علیرضا-چمنزار" class="level1 hero-main">
+<h1>علیرضا چمن‌زار</h1>
+<div class="hero-role">
+<p>تحلیلگر داده و پژوهشگر سیاست اجتماعی</p>
 </div>
-<div class="metadata">
-<a href="./posts/2024-07-26-welcome/index.html" class="no-external">
-<div class="listing-date">
-Jul 26, 2024
+<div class="hero-lede">
+<p>یادداشت‌های تحلیلی و آموزشی در دنیای تحلیل داده.</p>
 </div>
-<div class="listing-reading-time">1 دقیقه</div>
-</a>
+<div class="hero-actions">
+<p><a href="https://alirezach.github.io/cv.html" class="btn-solid">رزومه</a> <a href="index.xml" class="btn-line">خوراک RSS</a></p>
 </div>
+<div class="hero-links">
+<p><a href="https://github.com/alirezach">GitHub</a> <a href="https://www.linkedin.com/in/alirezachamanzar">LinkedIn</a> <a href="https://bsky.app/profile/alirezach.bsky.social">Bluesky</a> <a href="https://www.instagram.com/alirezach13/">Instagram</a> <a href="https://x.com/alirezach">X</a></p>
 </div>
+</section>
+<div class="hero-facts">
+<dl>
+<dt>ساکن</dt>
+<dd>
+تهران
+</dd>
+<dt>سردبیر</dt>
+<dd>
+<a href="https://engare.net">انگاره</a>، مجلهٔ علوم اجتماعی که بنیان گذاشته‌ام
+</dd>
+<dt>همچنین در</dt>
+<dd>
+<a href="https://ghalamrorefah.ir/writer/607/">قلمرو رفاه</a> و <a href="https://d-mag.ir/pauthor/alirezach/">دقیقه</a>
+</dd>
+<dt>به انگلیسی</dt>
+<dd>
+<a href="https://alirezach.github.io/projects.html">پروژه‌ها</a> و <a href="https://alirezach.github.io/cv.html">رزومه</a> در سایت اصلی
+</dd>
+</dl>
 </div>
+</div>
+<section id="یادداشتها" class="level2 band wrap notes">
+<h2 data-anchor-id="یادداشتها">یادداشت‌ها</h2>
+<div id="listing-notes-listing" class="notes-box quarto-listing quarto-listing-container-custom">
+
+<div class="notes-filter" role="group" aria-label="موضوع‌ها" hidden="">
+<button type="button" aria-pressed="true" data-subject="">همه <span>۱۵</span></button>
+
+<button type="button" aria-pressed="false" data-subject="قلمرو رفاه">قلمرو رفاه <span>۸</span></button>
+
+<button type="button" aria-pressed="false" data-subject="دقیقه">دقیقه <span>۳</span></button>
+
+<button type="button" aria-pressed="false" data-subject="داده">داده <span>۳</span></button>
+
+<button type="button" aria-pressed="false" data-subject="آموزش">آموزش <span>۲</span></button>
+
+<button type="button" aria-pressed="false" data-subject="معیشت">معیشت <span>۲</span></button>
+
+<button type="button" aria-pressed="false" data-subject="بازار کار">بازار کار <span>۲</span></button>
+
+<button type="button" aria-pressed="false" data-subject="پژوهشخوانی">پژوهشخوانی <span>۲</span></button>
+
+<button type="button" aria-pressed="false" data-subject="تحلیل داده">تحلیل داده <span>۲</span></button>
+
+<button type="button" aria-pressed="false" data-subject="محیط زیست">محیط زیست <span>۱</span></button>
+
+<button type="button" aria-pressed="false" data-subject="نابرابری">نابرابری <span>۱</span></button>
+
+<button type="button" aria-pressed="false" data-subject="عمومی">عمومی <span>۱</span></button>
+
+</div>
+<ul class="notes-list list">
+
+<li class="note" data-subjects="آموزش|قلمرو رفاه|دقیقه">
+<p class="note-when"><time datetime="2026-09-22">۳۱ شهریور ۱۴۰۵</time> <span class="note-time">۲ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2026-09-22-private-schools-64-fold/index.html" class="no-external">تعداد مدارس غیردولتی در سه دههٔ گذشته ۶۴ برابر شد</a></h3>
+<p class="note-desc">سقف شهریهٔ مصوب متوسطهٔ دوم در تهران از دستمزد پایهٔ یک سال کارگر حداقل‌بگیر بیشتر است. خلاصهٔ یادداشتی دربارهٔ کالایی‌سازی آموزش عمومی.</p>
+<p class="note-meta"><span>آموزش</span><span>قلمرو رفاه</span><span>دقیقه</span></p>
+</li>
+
+<li class="note" data-subjects="محیط زیست|قلمرو رفاه">
+<p class="note-when"><time datetime="2026-07-12">۲۱ تیر ۱۴۰۵</time> <span class="note-time">۱ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2026-07-12-heat-and-football/index.html" class="no-external">توقف دقیقهٔ ۲۲: وقتی گرما وارد تقویم رسمی فوتبال شد</a></h3>
+<p class="note-desc">فیفا برای گرما توقف اجباری گذاشته، اما پیش‌بینی می‌شود جام جهانی ۲۰۲۶ دست‌کم ۹ میلیون تن گاز گلخانه‌ای منتشر کند. خلاصهٔ یادداشتی دربارهٔ فوتبال و بحران اقلیمی.</p>
+<p class="note-meta"><span>محیط زیست</span><span>قلمرو رفاه</span></p>
+</li>
+
+<li class="note" data-subjects="معیشت|قلمرو رفاه">
+<p class="note-when"><time datetime="2026-06-21">۳۱ خرداد ۱۴۰۵</time> <span class="note-time">۱ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2026-06-21-inflation-and-welfare/index.html" class="no-external">تورم و بازتوزیع نابرابر رفاه</a></h3>
+<p class="note-desc">از فروردین ۱۳۹۵ تا اردیبهشت ۱۴۰۵ قیمت خوراکی‌ها بیش از ۴٬۰۰۰ درصد بالا رفته و فاصلهٔ تورم دهک‌ها باز شده است. خلاصهٔ یک یادداشت.</p>
+<p class="note-meta"><span>معیشت</span><span>قلمرو رفاه</span></p>
+</li>
+
+<li class="note" data-subjects="نابرابری|قلمرو رفاه">
+<p class="note-when"><time datetime="2026-06-03">۱۳ خرداد ۱۴۰۵</time> <span class="note-time">۲ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2026-06-03-geography-and-class/index.html" class="no-external">سایهٔ سنگین جغرافیا و طبقه بر آیندهٔ انسان</a></h3>
+<p class="note-desc">بانک جهانی می‌گوید نابرابری در خانه، محله و محل کار ساخته می‌شود، اما از ریشه‌های سیاسی آن کم می‌گوید. خلاصهٔ یادداشتی دربارهٔ شاخص تازهٔ سرمایهٔ انسانی.</p>
+<p class="note-meta"><span>نابرابری</span><span>قلمرو رفاه</span></p>
+</li>
+
+<li class="note" data-subjects="بازار کار|قلمرو رفاه">
+<p class="note-when"><time datetime="2026-05-26">۵ خرداد ۱۴۰۵</time> <span class="note-time">۲ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2026-05-26-poverty-and-war/index.html" class="no-external">جغرافیای فقر در شعاع جنگ</a></h3>
+<p class="note-desc">در سناریوی شوک نفتیِ سازمان بین‌المللی کار، ساعات کار در سال ۲۰۲۷ معادل ۳۸ میلیون شغل تمام‌وقت کاهش می‌یابد. خلاصهٔ یادداشتی دربارهٔ پیامدهای جنگ ۴۰روزه برای طبقات فرودست.</p>
+<p class="note-meta"><span>بازار کار</span><span>قلمرو رفاه</span></p>
+</li>
+
+<li class="note" data-subjects="معیشت|قلمرو رفاه">
+<p class="note-when"><time datetime="2026-05-12">۲۲ اردیبهشت ۱۴۰۵</time> <span class="note-time">۲ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2026-05-12-food-basket-and-wage/index.html" class="no-external">سفره‌ای که یارانه و کالابرگ هم نجاتش نداد</a></h3>
+<p class="note-desc">هزینهٔ سبد غذایی مطلوب یک خانوار ۳٫۱ نفری در فروردین ۱۴۰۵ حدود ۲۳ میلیون تومان است، بیشتر از حداقل دستمزد. خلاصهٔ یک یادداشت.</p>
+<p class="note-meta"><span>معیشت</span><span>قلمرو رفاه</span></p>
+</li>
+
+<li class="note" data-subjects="بازار کار|قلمرو رفاه">
+<p class="note-when"><time datetime="2026-02-28">۹ اسفند ۱۴۰۴</time> <span class="note-time">۲ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2026-02-28-decent-work/index.html" class="no-external">ثبات فریبنده در بازار کار جهان</a></h3>
+<p class="note-desc">نرخ بیکاری جهان ثابت مانده، اما ۲۸۴ میلیون کارگر در فقر مطلق‌اند و ۲٫۱ میلیارد نفر کار غیررسمی دارند. خلاصهٔ یادداشتی دربارهٔ فرسایش کار شایسته.</p>
+<p class="note-meta"><span>بازار کار</span><span>قلمرو رفاه</span></p>
+</li>
+
+<li class="note" data-subjects="آموزش|قلمرو رفاه">
+<p class="note-when"><time datetime="2026-02-23">۴ اسفند ۱۴۰۴</time> <span class="note-time">۲ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2026-02-23-phd-students/index.html" class="no-external">سراب توسعهٔ علمی</a></h3>
+<p class="note-desc">ایران حدود ۱۵۰ هزار دانشجوی دکتری دارد: ۴۳٫۳ درصد در علوم انسانی، ۱۰٫۶ درصد در علوم پایه و بیش از یک‌سوم در تهران. خلاصهٔ یک یادداشت.</p>
+<p class="note-meta"><span>آموزش</span><span>قلمرو رفاه</span></p>
+</li>
+
+<li class="note" data-subjects="داده|دقیقه">
+<p class="note-when"><time datetime="2025-12-26">۵ دی ۱۴۰۴</time> <span class="note-time">۲ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2025-12-26-public-data-in-iran/index.html" class="no-external">ضرورت انتشار داده‌های عمومی در ایران</a></h3>
+<p class="note-desc">قانون دسترسی آزاد به اطلاعات نزدیک به ۱۷ سال است تصویب شده، اما فاصلهٔ قانون و اجرا هنوز پر نشده است. خلاصهٔ یادداشتی دربارهٔ دادهٔ باز در ایران.</p>
+<p class="note-meta"><span>داده</span><span>دقیقه</span></p>
+</li>
+
+<li class="note" data-subjects="داده|دقیقه">
+<p class="note-when"><time datetime="2025-02-01">۱۳ بهمن ۱۴۰۳</time> <span class="note-time">۲ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2025-02-01-public-data-panel/index.html" class="no-external">گزارش نشست «داده عمومی، کالای عمومی، خیر عمومی»</a></h3>
+<p class="note-desc">شش سخنران از بازار سرمایه، دانشگاه، شورای شهر و کسب‌وکار دربارهٔ موانع انتشار دادهٔ عمومی در ایران حرف زدند. خلاصهٔ گزارش نشست.</p>
+<p class="note-meta"><span>داده</span><span>دقیقه</span></p>
+</li>
+
+<li class="note" data-subjects="پژوهشخوانی">
+<p class="note-when"><time datetime="2024-10-09">۱۸ مهر ۱۴۰۳</time> <span class="note-time">۲ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2024-10-09-ai-good-or-evil/index.html" class="no-external">هوش مصنوعی؛ خیر یا شر؟</a></h3>
+<p class="note-desc">بررسی پتانسیل‌ها و خطرات هوش مصنوعی و مسیری که باید برای مواجهه با آن طی کنیم</p>
+<p class="note-meta"><span>پژوهشخوانی</span></p>
+</li>
+
+<li class="note" data-subjects="تحلیل داده">
+<p class="note-when"><time datetime="2024-10-05">۱۴ مهر ۱۴۰۳</time> <span class="note-time">۲ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2024-10-05-extract-table-from-pdf/index.html" class="no-external">استخراج داده‌های جداول از PDF  بدون برنامه‌نویسی</a></h3>
+<p class="note-desc">استخراج یک یا چند جدول به صورت هم‌زمان از فایل‌های پی‌دی‌اف</p>
+<p class="note-meta"><span>تحلیل داده</span></p>
+</li>
+
+<li class="note" data-subjects="تحلیل داده|داده">
+<p class="note-when"><time datetime="2024-09-03">۱۳ شهریور ۱۴۰۳</time> <span class="note-time">۱۴ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2024-08-05-Olympic-history/index.html" class="no-external">المپیک زیر ذره‌بین</a></h3>
+<p class="note-desc">بررسی تاریخی داده‌های المپیک با تاکید بر برابری جنسیتی</p>
+<p class="note-meta"><span>تحلیل داده</span><span>داده</span></p>
+</li>
+
+<li class="note" data-subjects="پژوهشخوانی">
+<p class="note-when"><time datetime="2024-08-03">۱۳ مرداد ۱۴۰۳</time> <span class="note-time">۷ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2024-08-03-bigdata-privacy-poverty/index.html" class="no-external">فقر، کلان داده و حریم خصوصی</a></h3>
+<p class="note-desc">پیشرفت تکنولوژی‌هایی مثل هوش مصنوعی که زاده دنیای کلان داده‌ها هستند، آیا بشریت را به رفاه می‌رساند؟</p>
+<p class="note-meta"><span>پژوهشخوانی</span></p>
+</li>
+
+<li class="note" data-subjects="عمومی">
+<p class="note-when"><time datetime="2024-07-26">۵ مرداد ۱۴۰۳</time> <span class="note-time">۱ دقیقه</span></p>
+<h3 class="note-title no-anchor"><a href="./posts/2024-07-26-welcome/index.html" class="no-external">به وبلاگ من خوش‌آمدید</a></h3>
+<p class="note-desc">این اولین تلاش من برای راه‌اندازی وبلاگ به کمک R و کوارتو هست.</p>
+<p class="note-meta"><span>عمومی</span></p>
+</li>
+
+</ul>
+<script>
+// The subject buttons. Without this script the list shows every note and the
+// buttons stay hidden.
+(() => {
+  const filter = document.querySelector(".notes-filter");
+  if (!filter) return;
+  const notes = Array.from(document.querySelectorAll(".notes-list .note"));
+  const buttons = Array.from(filter.querySelectorAll("button"));
+  filter.hidden = false;
+  filter.addEventListener("click", (event) => {
+    const button = event.target.closest("button");
+    if (!button) return;
+    const subject = button.dataset.subject;
+    buttons.forEach((other) => other.setAttribute("aria-pressed", String(other === button)));
+    notes.forEach((note) => {
+      note.hidden = Boolean(subject) && !note.dataset.subjects.split("|").includes(subject);
+    });
+  });
+})();
+</script>
 <div class="listing-no-matching d-none">آیتم‌های مطابق وجود ندارد</div>
-</div></main> <!-- /main -->
+</div>
+</section>
+
+
+
+
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -884,13 +603,6 @@ Jul 26, 2024
       window.document.body.appendChild(a);
     }
     setColorSchemeToggle(hasAlternateSentinel())
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -969,6 +681,11 @@ Jul 26, 2024
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -1286,13 +1003,13 @@ Jul 26, 2024
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>ساخته شده با R و کوارتو بر بستر گیتهاب</p>
+<p>© ۱۴۰۳–۱۴۰۵ علیرضا چمن‌زار</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
-<p>©<a href="https://github.com/alirezach">علیرضا چمن‌زار</a> 1403~</p>
+<p>ساخته شده با R و <a href="https://quarto.org">کوارتو</a> بر بستر گیتهاب · <a href="https://github.com/alirezach/persian">سورس کد</a> · <a href="https://github.com/alirezach/persian/issues">گزارش مشکل</a></p>
 </div>
   </div>
 </footer>
@@ -1300,4 +1017,5 @@ Jul 26, 2024
 
 
 
+<script src="site_libs/quarto-contrib/pixel-art-1.0.0/pixel.js"></script>
 </body></html>
