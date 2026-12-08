@@ -1,0 +1,98 @@
+```{=html}
+<%
+// notes.ejs: the list of notes on the home page (index.qmd, listing).
+// One row for each note: the date in the Persian calendar and the reading
+// time in the side rail, then the title, the summary and the subjects.
+// Above the list: one button for each subject. Styling: styles/fa.scss.
+
+const MONTHS = ["فروردین", "اردیبهشت", "خرداد", "تیر", "مرداد", "شهریور", "مهر", "آبان", "آذر", "دی", "بهمن", "اسفند"];
+const FA = "۰۱۲۳۴۵۶۷۸۹";
+const toFa = (value) => String(value).replace(/[0-9]/g, (d) => FA[d]);
+const toLatin = (value) => String(value).replace(/[۰-۹]/g, (d) => FA.indexOf(d));
+const safe = (value) => String(value).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+
+// Gregorian date to Persian (Jalali) date; the same sum as filters/fa.lua.
+function jalali(gy, gm, gd) {
+  const before = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
+  const gy2 = gm > 2 ? gy + 1 : gy;
+  let days = 355666 + 365 * gy + Math.floor((gy2 + 3) / 4) - Math.floor((gy2 + 99) / 100) + Math.floor((gy2 + 399) / 400) + gd + before[gm - 1];
+  let jy = -1595 + 33 * Math.floor(days / 12053);
+  days %= 12053;
+  jy += 4 * Math.floor(days / 1461);
+  days %= 1461;
+  if (days > 365) {
+    jy += Math.floor((days - 1) / 365);
+    days = (days - 1) % 365;
+  }
+  return days < 186 ? [jy, 1 + Math.floor(days / 31), 1 + (days % 31)] : [jy, 7 + Math.floor((days - 186) / 30), 1 + ((days - 186) % 30)];
+}
+
+// The listing hands the date over as year-month-day (date-format in index.qmd).
+function when(item) {
+  const raw = item.date;
+  let parts = null;
+  if (raw instanceof Date && !isNaN(raw)) {
+    parts = [raw.getUTCFullYear(), raw.getUTCMonth() + 1, raw.getUTCDate()];
+  } else {
+    const found = toLatin(raw || "").match(/(\d{4})\D(\d{1,2})\D(\d{1,2})/);
+    if (found) parts = found.slice(1).map(Number);
+  }
+  if (!parts || parts[1] < 1 || parts[1] > 12) return { iso: "", text: String(raw || "") };
+  // A year below 1700 is a Persian date already.
+  const [y, m, d] = parts[0] < 1700 ? parts : jalali(parts[0], parts[1], parts[2]);
+  const two = (n) => String(n).padStart(2, "0");
+  return {
+    iso: parts[0] < 1700 ? "" : parts[0] + "-" + two(parts[1]) + "-" + two(parts[2]),
+    text: toFa(d) + " " + MONTHS[m - 1] + " " + toFa(y),
+  };
+}
+
+const minutes = (item) => {
+  const found = toLatin(item["reading-time"] || "").match(/\d+/);
+  return found ? toFa(found[0]) + " دقیقه" : "";
+};
+
+const subjectsOf = (item) => (Array.isArray(item.categories) ? item.categories : item.categories ? [item.categories] : []).map(String);
+
+// Subjects with the most notes first.
+const count = {};
+for (const item of items) for (const subject of subjectsOf(item)) count[subject] = (count[subject] || 0) + 1;
+const subjects = Object.keys(count).sort((a, b) => count[b] - count[a]);
+%>
+<div class="notes-filter" role="group" aria-label="موضوع‌ها" hidden>
+<button type="button" aria-pressed="true" data-subject="">همه <span><%= toFa(items.length) %></span></button>
+<% for (const subject of subjects) { %>
+<button type="button" aria-pressed="false" data-subject="<%= safe(subject) %>"><%= safe(subject) %> <span><%= toFa(count[subject]) %></span></button>
+<% } %>
+</div>
+<ul class="notes-list list">
+<% for (const item of items) { const day = when(item); const time = minutes(item); %>
+<li class="note" data-subjects="<%= safe(subjectsOf(item).join("|")) %>">
+<p class="note-when"><time<% if (day.iso) { %> datetime="<%= day.iso %>"<% } %>><%= day.text %></time><% if (time) { %> <span class="note-time"><%= time %></span><% } %></p>
+<h3 class="note-title no-anchor"><a href="<%- item.path %>" class="no-external"><%= item.title %></a></h3>
+<% if (item.description) { %><p class="note-desc"><%= item.description %></p><% } %>
+<p class="note-meta"><% for (const subject of subjectsOf(item)) { %><span><%= safe(subject) %></span><% } %></p>
+</li>
+<% } %>
+</ul>
+<script>
+// The subject buttons. Without this script the list shows every note and the
+// buttons stay hidden.
+(() => {
+  const filter = document.querySelector(".notes-filter");
+  if (!filter) return;
+  const notes = Array.from(document.querySelectorAll(".notes-list .note"));
+  const buttons = Array.from(filter.querySelectorAll("button"));
+  filter.hidden = false;
+  filter.addEventListener("click", (event) => {
+    const button = event.target.closest("button");
+    if (!button) return;
+    const subject = button.dataset.subject;
+    buttons.forEach((other) => other.setAttribute("aria-pressed", String(other === button)));
+    notes.forEach((note) => {
+      note.hidden = Boolean(subject) && !note.dataset.subjects.split("|").includes(subject);
+    });
+  });
+})();
+</script>
+```

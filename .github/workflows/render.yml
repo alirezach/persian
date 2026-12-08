@@ -1,0 +1,106 @@
+name: Render blog (redesign branch)
+
+# Renders the blog on GitHub and commits docs/ to the branch it ran on, with a
+# short report in .ci/status.txt. It runs on pushes to redesign-2026 and when
+# started by hand from the Actions tab. It never runs on pushes to gh-pages,
+# so rendering locally and pushing docs/ keeps working as before.
+on:
+  workflow_dispatch:
+  push:
+    branches: [redesign-2026]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Quarto
+        id: setup
+        continue-on-error: true
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.10.19
+
+      - name: Set up Quarto, second try
+        if: steps.setup.outcome == 'failure'
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.10.19
+
+      # Stylesheets, fonts, portrait and the landscape script of the main site.
+      - name: Copy the shared look from the main site
+        id: sync
+        continue-on-error: true
+        run: bash scripts/sync-design.sh 2>&1 | tee /tmp/sync.log
+
+      # Posts with R code are frozen (_freeze/), so no R is needed here.
+      - name: Render
+        id: html
+        continue-on-error: true
+        run: quarto render 2>&1 | tee /tmp/html.log
+
+      - name: Keep the committed pages if the render failed
+        if: steps.html.outcome != 'success'
+        run: |
+          rm -rf docs
+          git checkout HEAD -- docs || true
+
+      - name: Report and commit
+        if: ${{ !cancelled() }}
+        env:
+          SYNC_OUTCOME: ${{ steps.sync.outcome }}
+          HTML_OUTCOME: ${{ steps.html.outcome }}
+        run: |
+          mkdir -p .ci
+          count() { grep -o "$1" "$2" 2>/dev/null | wc -l; }
+          {
+            echo "commit: ${GITHUB_SHA}"
+            echo "when: $(date -u '+%Y-%m-%d %H:%M UTC')"
+            echo "quarto: $(quarto --version 2>/dev/null || echo missing)"
+            echo "shared look: ${SYNC_OUTCOME:-skipped}"
+            sed 's/^/  /' /tmp/sync.log 2>/dev/null || true
+            echo "html: ${HTML_OUTCOME:-skipped}"
+            echo "post folders in docs: $(ls -d docs/posts/*/ 2>/dev/null | wc -l)"
+            echo "feed items: $(count '<item>' docs/index.xml)"
+            echo "home page: $(wc -c < docs/index.html 2>/dev/null || echo 0) bytes"
+            echo "  html tag: $(grep -o '<html[^>]*>' docs/index.html 2>/dev/null | head -n 1)"
+            echo "  landscape: $(count 'class="scene"' docs/index.html), portrait: $(count 'class="hero-avatar"' docs/index.html), facts: $(count 'class="hero-facts"' docs/index.html)"
+            echo "  notes in the list: $(count '<li class="note"' docs/index.html), subject buttons: $(count 'data-subject=' docs/index.html)"
+            echo "  first dates: $(grep -o '<time[^>]*>[^<]*' docs/index.html 2>/dev/null | head -n 3 | tr '\n' ' ')"
+            echo "  pixel.js: $(count 'pixel-art-1.0.0/pixel.js' docs/index.html)"
+            echo "  left as written (x- or ejs marks): $(grep -c 'x-scene\|<%' docs/index.html 2>/dev/null || true)"
+            echo "  loads from other sites: $(grep -o '\(src\|href\)="https\?://[^"]*\.\(js\|css\)[^"]*"' docs/index.html 2>/dev/null | tr '\n' ' ')"
+            echo "dates on note pages:"
+            for page in docs/posts/*/index.html; do
+              echo "  $(basename "$(dirname "$page")"): $(grep -o '<p class="date">[^<]*' "$page" | head -n 1 | sed 's/<p class="date">//')"
+            done
+            echo "stylesheets:"
+            for sheet in docs/site_libs/bootstrap/bootstrap-*.min.css; do
+              echo "  $(basename "$sheet"): $(wc -c < "$sheet") bytes, note rows: $(count 'notes-filter' "$sheet"), scene: $(count 'scene-frame' "$sheet")"
+            done
+            echo "fonts next to the stylesheets: $(ls docs/site_libs/bootstrap/fonts 2>/dev/null | tr '\n' ' ')"
+            echo "--- last lines of the render log"
+            tail -n 60 /tmp/html.log 2>/dev/null || true
+          } > .ci/status.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs .ci styles fonts images filters
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit --quiet -m "CI render for ${GITHUB_SHA::7}"
+            git push origin "HEAD:${GITHUB_REF_NAME}" || { git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; }
+          fi
