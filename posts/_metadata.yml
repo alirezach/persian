@@ -2,8 +2,8 @@
 
 freeze: true
 
-# Enable banner style title blocks
-title-block-banner: true
+# The head of a note is plain: no banner (styles/fa.scss lays it out).
+title-block-banner: false
 
 # Author name of all blog posts
 author: 'علیرضا چمن‌زار'
@@ -13,4 +13,3 @@ toc: true
 toc-depth: 3
 
 #page-layout: article
-

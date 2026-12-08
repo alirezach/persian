@@ -1,0 +1,45 @@
+# Colours and font names, the same as on the main site (alirezach.github.io).
+meta:
+  name: Alireza Chamanzar
+  link:
+    home: https://alirezach.github.io/persian
+    github: https://github.com/alirezach
+
+color:
+  palette:
+    main: "#0074AD"       # links and text in blue
+    accent: "#41A1CF"     # edges and marks
+    signal: "#E39A1D"     # data highlight: chart end point, active marks
+    # Neutrals tuned for each mode
+    ink: "#2C2C2C"        # graphite text on light background
+    paper: "#FEFFFC"      # light mode background, a warm paper white
+    ink-dark: "#F1F2EE"   # light text on dark background
+    paper-dark: "#1F1F29" # dark mode background
+    muted-light: "#646464"
+    muted-dark: "#A2A6A6"
+
+  foreground: ink
+  background: paper
+  primary: main
+  secondary: accent
+  light: paper
+  dark: paper-dark
+
+typography:
+  # The font files are in fonts/ and styles/fonts.scss loads them. "system"
+  # keeps Quarto from adding a font service of its own to every page.
+  fonts:
+    - family: Vazirmatn
+      source: system
+    - family: Roboto Mono
+      source: system
+
+  base:
+    family: Vazirmatn
+    line-height: 1.6
+  headings:
+    family: Vazirmatn
+    weight: 700
+  monospace:
+    family: Roboto Mono
+    size: 0.9em
