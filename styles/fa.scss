@@ -1,0 +1,450 @@
+/*-- scss:rules --*/
+
+/* Persian layer for the blog: right-to-left fixes and the note list.
+   It loads after the styles shared with the main site (site.scss,
+   quarto-shell.scss, home.scss), so the colours, the buttons, the bands and
+   the pixel header come from there. */
+
+/* ------------------------------------------------------ script and type -- */
+
+/* Roboto Mono has no Persian letters or digits, and its wide space pulls
+   Persian words apart. Dates and labels are set in the text font here; only
+   the row of Latin names in the header stays monospaced. */
+body {
+  --mono: "Vazirmatn", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --latin-mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --rail: 7rem;
+  line-height: 1.9;
+}
+
+/* Persian is written joined up: tracking pulls the letters apart. */
+body,
+body * {
+  letter-spacing: 0 !important;
+}
+
+h1, h2, h3, h4, h5 {
+  line-height: 1.5;
+}
+
+ul,
+ol {
+  padding-inline: 2rem 0;
+}
+
+.navbar-nav,
+.dropdown-menu {
+  padding-inline: 0;
+}
+
+/* -------------------------------------------------------------- navbar -- */
+
+.navbar .navbar-brand {
+  margin-inline: 0 1rem;
+}
+
+.navbar .navbar-nav.ms-auto {
+  margin-inline: auto 0 !important;
+}
+
+.navbar .navbar-title::before,
+.band > h2::before,
+.band > section > h2::before {
+  margin-inline: 0 0.6em;
+}
+
+.navbar .navbar-nav .nav-link {
+  font-size: 1rem;
+}
+
+/* -------------------------------------------------------------- header -- */
+
+.hero-avatar {
+  right: calc(var(--gutter) + var(--avatar-left));
+  left: auto;
+}
+
+.hero-main h1 {
+  font-size: clamp(2.2rem, 1.3rem + 3vw, 3.3rem);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.hero-role p {
+  margin-top: 0.3rem;
+  line-height: 1.7;
+}
+
+.hero-lede p {
+  margin-top: 1rem;
+  line-height: 2;
+}
+
+.hero-links p {
+  font-family: var(--latin-mono);
+  font-size: 0.8rem;
+}
+
+.hero-facts dl {
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+}
+
+.hero-facts dt {
+  font: 400 0.85rem/2 var(--mono);
+  text-transform: none;
+}
+
+.hero-facts dd {
+  line-height: 1.9;
+}
+
+/* ---------------------------------------------------------------- notes -- */
+
+/* The band keeps its heading in the side column. The list of subjects sits
+   below the heading, and the notes take the wide column. */
+
+.band.notes {
+  grid-template-rows: auto 1fr;
+}
+
+.band.notes > h2 {
+  grid-row: 1;
+}
+
+.notes-box {
+  display: contents;
+}
+
+/* The list stays in view while the notes scroll past. Its text lines up
+   with the heading above: --mark is the room the pixel flower takes there. */
+.notes-filter {
+  --mark: 1.56rem;
+  position: sticky;
+  top: 5rem;
+  display: flex;
+  flex-direction: column;
+  grid-column: 1;
+  grid-row: 2;
+  align-items: flex-start;
+  align-self: start;
+  margin-top: 1.25rem;
+  padding-inline-start: var(--mark);
+}
+
+.notes-filter button {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  border: 0;
+  padding: 0.12rem 0;
+  background: none;
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.notes-filter button:hover {
+  color: var(--blue);
+}
+
+.notes-filter button span {
+  color: var(--muted);
+  font: 400 0.8rem/1 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.notes-filter button[aria-pressed="true"] {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* The chosen subject carries one pixel of the signal colour, under the
+   flower of the heading. */
+.notes-filter button[aria-pressed="true"]::before {
+  position: absolute;
+  top: calc(50% - 0.22em);
+  inset-inline-start: calc(0.17rem - var(--mark));
+  width: 0.45em;
+  height: 0.45em;
+  background: var(--signal);
+  content: "";
+}
+
+.notes-list {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  margin: 0;
+  border-top: 1px solid var(--line-strong);
+  padding: 0;
+  list-style: none;
+}
+
+.note {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--rail) minmax(0, 1fr);
+  column-gap: 1.5rem;
+  border-bottom: 1px solid var(--line);
+  padding: 1.15rem 0 1.25rem;
+  transition: background-color 0.15s ease;
+}
+
+.note:hover {
+  background: var(--paper-soft);
+}
+
+/* When it was written and how long it takes to read, in the side rail. */
+.band .note-when {
+  display: flex;
+  flex-direction: column;
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  margin: 0;
+  color: var(--muted);
+  font: 400 0.85rem/2.35 var(--mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.note-time {
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.note-title {
+  grid-column: 2;
+  margin: 0 0 0.25rem;
+  font-size: 1.18rem;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.note-title a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.note-title a::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.note:hover .note-title a {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.band .note-desc {
+  grid-column: 2;
+  max-width: 42rem;
+  margin: 0 0 0.45rem;
+  color: var(--ink-soft);
+  font-size: 0.97rem;
+  line-height: 1.95;
+}
+
+.note-meta {
+  display: flex;
+  flex-wrap: wrap;
+  grid-column: 2;
+  gap: 0 1.1rem;
+  margin: 0;
+  color: var(--muted);
+  font: 400 0.82rem/1.9 var(--mono);
+}
+
+/* --------------------------------------------------------------- footer -- */
+
+/* Quarto names the two ends of the footer left and right; here the first
+   one stands on the right. */
+footer.footer .nav-footer-left {
+  text-align: start;
+}
+
+footer.footer .nav-footer-right {
+  text-align: end;
+}
+
+/* -------------------------------------------------------------- article -- */
+
+/* Head of a note: subjects, title, the one-line summary, then author and
+   date on one quiet line. Quarto writes the subjects after the title and
+   the summary outside this box; the order is set here. */
+
+#title-block-header.quarto-title-block {
+  display: flex;
+  flex-direction: column;
+  margin-block: 0.75rem 2.25rem;
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 1.1rem;
+}
+
+.quarto-title-block .quarto-title {
+  display: flex;
+  flex-direction: column;
+}
+
+.quarto-title-block .quarto-title h1.title {
+  margin: 0;
+  font-size: clamp(1.7rem, 1.25rem + 1.6vw, 2.35rem);
+  line-height: 1.55;
+  text-wrap: balance;
+}
+
+#title-block-header .quarto-title .quarto-categories {
+  display: flex;
+  flex-wrap: wrap;
+  order: -1;
+  gap: 0 1.1rem;
+  margin: 0 0 0.5rem;
+  padding: 0;
+}
+
+#title-block-header .quarto-title .quarto-categories .quarto-category {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.9;
+  opacity: 1;
+  text-transform: none;
+}
+
+.quarto-title-block .description {
+  max-width: 42rem;
+  margin-top: 0.6rem;
+  color: var(--ink-soft);
+  font-size: 1.12rem;
+  line-height: 1.95;
+}
+
+#title-block-header.quarto-title-block.default .quarto-title-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.4rem;
+  margin: 1.1rem 0 0;
+  color: var(--muted);
+  font-size: 0.87rem;
+}
+
+.quarto-title-block .quarto-title-meta-heading {
+  display: none;
+}
+
+.quarto-title-block .quarto-title-meta-contents p {
+  margin: 0;
+}
+
+/* Reading text. */
+main.content {
+  font-size: 1.06rem;
+  line-height: 2.05;
+}
+
+main.content :is(h2, h3, h4) {
+  margin-top: 2.2rem;
+  line-height: 1.7;
+}
+
+main.content blockquote {
+  border-right: 0.25rem solid var(--line-strong);
+  border-left: 0;
+  padding-right: 1.1rem;
+  padding-left: 0;
+}
+
+/* Code and its output stay left to right. */
+main.content pre,
+main.content code,
+main.content .sourceCode,
+main.content .cell-output {
+  direction: ltr;
+  text-align: left;
+}
+
+main.content :not(pre) > code {
+  unicode-bidi: isolate;
+}
+
+/* "On this page", beside long notes. */
+.sidebar nav[role="doc-toc"] ul {
+  padding-inline: 0;
+}
+
+.sidebar nav[role="doc-toc"] ul > li > a {
+  border-right: 1px solid var(--line);
+  border-left: 0;
+  padding-right: 0.7rem;
+  padding-left: 0;
+}
+
+.sidebar nav[role="doc-toc"] ul > li > ul > li > a {
+  padding-right: 1.6rem;
+}
+
+.sidebar nav[role="doc-toc"] ul > li > a.active {
+  border-right-color: var(--signal);
+  border-left: 0;
+  color: var(--ink) !important;
+}
+
+/* ------------------------------------------------------- small screens -- */
+
+@media (max-width: 860px) {
+  .notes-filter {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin: 0 0 1.4rem;
+    padding: 0;
+  }
+
+  .notes-filter button {
+    border: 1px solid var(--line-strong);
+    padding: 0.2rem 0.65rem;
+    font-size: 0.88rem;
+  }
+
+  .notes-filter button[aria-pressed="true"]::before {
+    display: none;
+  }
+
+  .notes-filter button[aria-pressed="true"] {
+    border-color: var(--ink);
+    background: var(--ink);
+    color: var(--paper);
+    font-weight: 400;
+  }
+
+  .notes-filter button[aria-pressed="true"] span {
+    color: inherit;
+  }
+}
+
+@media (max-width: 640px) {
+  .note {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .band .note-when,
+  .note-title,
+  .band .note-desc,
+  .note-meta {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .band .note-when {
+    flex-direction: row;
+    gap: 0 1rem;
+    align-items: baseline;
+    line-height: 1.9;
+  }
+}

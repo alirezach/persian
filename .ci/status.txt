@@ -1,24 +1,55 @@
-commit: 5add345dd9b0acb47c72363ed0cd58a1fbb0a9dd
-when: 2026-12-05 07:59 UTC
+commit: fe4b66e7d79d834ab153bab15e3a29555333777e
+when: 2026-12-08 23:47 UTC
 quarto: 1.10.19
+shared look: success
+  ok       styles/fonts.scss
+  ok       styles/site.scss
+  ok       styles/quarto-shell.scss
+  ok       styles/home.scss
+  ok       styles/site-dark.scss
+  ok       filters/pixel.js
+  ok       fonts/roboto-mono-latin-ext.woff2
+  ok       fonts/roboto-mono-latin.woff2
+  ok       fonts/vazirmatn-arabic.woff2
+  ok       fonts/vazirmatn-latin-ext.woff2
+  ok       fonts/vazirmatn-latin.woff2
+  ok       fonts/OFL-roboto-mono.txt
+  ok       fonts/OFL-vazirmatn.txt
+  ok       images/portrait.jpg
+  ok       images/favicon.svg
 html: success
 post folders in docs: 15
-  docs/posts/2024-07-26-welcome/
-  docs/posts/2024-08-03-bigdata-privacy-poverty/
-  docs/posts/2024-08-05-Olympic-history/
-  docs/posts/2024-10-05-extract-table-from-pdf/
-  docs/posts/2024-10-09-ai-good-or-evil/
-  docs/posts/2025-02-01-public-data-panel/
-  docs/posts/2025-12-26-public-data-in-iran/
-  docs/posts/2026-02-23-phd-students/
-  docs/posts/2026-02-28-decent-work/
-  docs/posts/2026-05-12-food-basket-and-wage/
-  docs/posts/2026-05-26-poverty-and-war/
-  docs/posts/2026-06-03-geography-and-class/
-  docs/posts/2026-06-21-inflation-and-welfare/
-  docs/posts/2026-07-12-heat-and-football/
-  docs/posts/2026-09-22-private-schools-64-fold/
 feed items: 15
+home page: 49079 bytes
+  html tag: <html xmlns="http://www.w3.org/1999/xhtml" lang="fa" xml:lang="fa" dir="rtl">
+  landscape: 1, portrait: 1, facts: 1
+  notes in the list: 15, subject buttons: 12
+  first dates: <time datetime="2026-09-22">۳۱ شهریور ۱۴۰۵ <time datetime="2026-07-12">۲۱ تیر ۱۴۰۵ <time datetime="2026-06-21">۳۱ خرداد ۱۴۰۵ 
+  pixel.js: 1
+  left as written (x- or ejs marks): 0
+  loads from other sites: src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" 
+dates on note pages:
+  2024-07-26-welcome: ۵ مرداد ۱۴۰۳
+  2024-08-03-bigdata-privacy-poverty: ۱۳ مرداد ۱۴۰۳
+  2024-08-05-Olympic-history: ۱۳ شهریور ۱۴۰۳
+  2024-10-05-extract-table-from-pdf: ۱۴ مهر ۱۴۰۳
+  2024-10-09-ai-good-or-evil: ۱۸ مهر ۱۴۰۳
+  2025-02-01-public-data-panel: ۱۳ بهمن ۱۴۰۳
+  2025-12-26-public-data-in-iran: ۵ دی ۱۴۰۴
+  2026-02-23-phd-students: ۴ اسفند ۱۴۰۴
+  2026-02-28-decent-work: ۹ اسفند ۱۴۰۴
+  2026-05-12-food-basket-and-wage: ۲۲ اردیبهشت ۱۴۰۵
+  2026-05-26-poverty-and-war: ۵ خرداد ۱۴۰۵
+  2026-06-03-geography-and-class: ۱۳ خرداد ۱۴۰۵
+  2026-06-21-inflation-and-welfare: ۳۱ خرداد ۱۴۰۵
+  2026-07-12-heat-and-football: ۲۱ تیر ۱۴۰۵
+  2026-09-22-private-schools-64-fold: ۳۱ شهریور ۱۴۰۵
+stylesheets:
+  bootstrap-84b4737fc21d9270146d86c77ac646b0.min.css: 534387 bytes, note rows: 11, scene: 4
+  bootstrap-8a5d916fe02867eedbeb70f7cbb81320.min.css: 539527 bytes, note rows: 11, scene: 4
+  bootstrap-dark-08c9f46926ddc2532b50c9d5bbe176b3.min.css: 534541 bytes, note rows: 11, scene: 4
+  bootstrap-dark-7f9a07de3f2ee6317ef358646ab99df1.min.css: 539685 bytes, note rows: 11, scene: 4
+fonts next to the stylesheets: roboto-mono-latin-ext.woff2 roboto-mono-latin.woff2 vazirmatn-arabic.woff2 vazirmatn-latin-ext.woff2 vazirmatn-latin.woff2 
 --- last lines of the render log
 [1m[34m[ 1/17] about.qmd[39m[22m
 [1m[34m[ 2/17] posts/2024-07-26-welcome/index.qmd[39m[22m

@@ -1,44 +1,66 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - images/portrait.jpg
+    - images/favicon.svg
+    # Licence texts of the web fonts. Quarto copies the font files themselves,
+    # because styles/fonts.scss refers to them.
+    - "fonts/*.txt"
+
+# The pages are Persian and read from right to left.
+lang: fa
+dir: rtl
 
 website:
   site-url: "https://alirezach.github.io/persian"
   title: "تحلیل داده با علی‌رضا"
-  reader-mode: true
+  description: "یادداشت‌های تحلیلی و آموزشی علیرضا چمن‌زار در دنیای تحلیل داده."
+  favicon: images/favicon.svg
   open-graph: true
-  twitter-card: 
+  twitter-card:
     site: "@alirezach"
   navbar:
-    left:
-      - text: صفحه اصلی
-        href: https://alirezach.github.io
-      - text: وبلاگ
+    title: "تحلیل داده با علی‌رضا"
+    right:
+      - text: یادداشت‌ها
         href: index.qmd
+      - text: سایت انگلیسی
+        href: https://alirezach.github.io
       - icon: rss
         href: index.xml
-#      - about.qmd
-      - icon: linkedin
-        href: https://www.linkedin.com/in/alirezachamanzar/
-      - icon: twitter
-        href: https://x.com/alirezach
+        aria-label: خوراک RSS
       - icon: github
-        menu:
-          - text: سورس کد
-            url:  https://github.com/alirezach/persian
-          - text: مشکلات را گزارش دهید
-            url:  https://github.com/alirezach/persian/issues
+        href: https://github.com/alirezach
+        aria-label: GitHub
   page-footer:
     border: false
-    right: "©[علیرضا چمن‌زار](https://github.com/alirezach) 1403~"
-    left: "ساخته شده با R و کوارتو بر بستر گیتهاب"
+    left: "© ۱۴۰۳–۱۴۰۵ علیرضا چمن‌زار"
+    right: "ساخته شده با R و [کوارتو](https://quarto.org) بر بستر گیتهاب · [سورس کد](https://github.com/alirezach/persian) · [گزارش مشکل](https://github.com/alirezach/persian/issues)"
+
+# pixel.lua builds the landscape at the top of the home page. fa.lua writes
+# the date of each note in the Persian calendar.
+filters:
+  - filters/pixel.lua
+  - filters/fa.lua
 
 format:
   html:
+    # The look is shared with the main site (alirezach.github.io):
+    # scripts/sync-design.sh copies fonts.scss, site.scss, quarto-shell.scss,
+    # home.scss and site-dark.scss from there, with the fonts, the portrait
+    # and filters/pixel.js. Only styles/fa.scss belongs to this blog: the
+    # right-to-left fixes, the list of notes and the head of a note.
+    # Colours and font names: _brand.yml.
     theme:
-      light: Litera
-      dark:  Cyborg
-    css: fa.css
+      light: [default, styles/fonts.scss, styles/site.scss, styles/quarto-shell.scss, styles/home.scss, styles/fa.scss]
+      dark: [default, styles/fonts.scss, styles/site.scss, styles/quarto-shell.scss, styles/home.scss, styles/fa.scss, styles/site-dark.scss]
+    respect-user-color-scheme: true
+    link-external-icon: false
+    link-external-newwindow: true
+    highlight-style:
+      light: pygments
+      dark: gruvbox
+
 language: fa.yml
 editor: visual
-
