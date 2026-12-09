@@ -1,5 +1,5 @@
-commit: fe4b66e7d79d834ab153bab15e3a29555333777e
-when: 2026-12-08 23:47 UTC
+commit: c375286a055a52eebbbb90ef7715e529ec312f36
+when: 2026-12-09 00:23 UTC
 quarto: 1.10.19
 shared look: success
   ok       styles/fonts.scss
@@ -20,7 +20,7 @@ shared look: success
 html: success
 post folders in docs: 15
 feed items: 15
-home page: 49079 bytes
+home page: 49204 bytes
   html tag: <html xmlns="http://www.w3.org/1999/xhtml" lang="fa" xml:lang="fa" dir="rtl">
   landscape: 1, portrait: 1, facts: 1
   notes in the list: 15, subject buttons: 12
