@@ -25,7 +25,10 @@ website:
     right:
       - text: یادداشت‌ها
         href: index.qmd
-      - text: سایت انگلیسی
+      # CV and English lead to the main site.
+      - text: CV
+        href: https://alirezach.github.io/cv.html
+      - text: English
         href: https://alirezach.github.io
       - icon: rss
         href: index.xml
